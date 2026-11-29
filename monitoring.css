@@ -1448,7 +1448,7 @@ main{padding:8px 12px 22px !important;}
 
 /* Original style block 40 */
 /* Visual-only refinement requested: logo blends with header (not button/plate), title larger and bold Poppins. */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap');
+/* Poppins font is preloaded non-blocking from monitoring.html. */
 .top .brandmark{
   width:126px!important;height:50px!important;min-width:126px!important;max-width:126px!important;flex:0 0 126px!important;
   padding:0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important;
