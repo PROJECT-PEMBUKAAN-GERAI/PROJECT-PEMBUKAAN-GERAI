@@ -308,8 +308,14 @@ body.gpc-viewer-locked.presentation .map-top{
   background:#fff!important;border-bottom:1px solid #d5e0e8!important;
   overflow:visible!important;z-index:950!important;pointer-events:auto!important;
 }
-body.gpc-viewer-locked.presentation .map-top .map-heading,
-body.gpc-viewer-locked.presentation .map-top #floatingExportScoring{display:none!important;}
+body.gpc-viewer-locked.presentation .map-top .map-heading{display:none!important;}
+body.gpc-viewer-locked.presentation .map-top #floatingExportScoring{
+  display:inline-flex!important;
+  visibility:visible!important;
+  opacity:1!important;
+  position:static!important;
+  pointer-events:auto!important;
+}
 body.gpc-viewer-locked.presentation .map-top .map-quick-search{
   display:flex!important;visibility:visible!important;opacity:1!important;
   position:static!important;inset:auto!important;flex:1 1 300px!important;
