@@ -5,7 +5,7 @@
 <title>PETA CABANG DAN PEMBUKAAN GERAI JABODETABEK</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <link rel="stylesheet" href="map.css">
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
 
 
@@ -75,7 +75,7 @@
 </aside>
 <main class="mapwrap"><div class="map-top"><div class="map-heading"><b id="mapTitle">Peta Kecamatan Jabodetabek</b><div class="hint">Klik wilayah untuk memilih dan mewarnai. Zoom untuk melihat detail kelurahan.</div></div><button id="floatingExportScoring" type="button" title="Export data scoring Excel">⬇ Export Scoring</button><div class="map-quick-search"><div class="searchbox"><input id="mapQuickSearch" type="search" autocomplete="off" placeholder="Cari nama wilayah… contoh: Ciputat"><div id="mapSearchSuggestions" class="search-suggestions"></div></div><button id="mapQuickSearchBtn" type="button">Cari</button></div><label class="hint map-label-toggle"><input type="checkbox" id="showLabels" checked> Tampilkan nama wilayah</label></div><div class="map-stage"><div id="map"></div><div class="caption-list" id="captionDisplay"></div><div id="mapStatus" class="map-status">Menghubungkan ke layanan batas administrasi…</div></div></main></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="map.js"></script>
 
 
