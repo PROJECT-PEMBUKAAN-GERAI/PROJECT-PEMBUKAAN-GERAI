@@ -6598,3 +6598,10 @@ html body #equipmentDashContent .eq-main > .eq-overall-card .eq-overview {
     padding: 5px 6px 0 !important;
   }
 }
+
+
+/* DISPLAY ONLY: hide the Monitoring submenu while the Q4 & Q1 workspace is active. */
+body:has(#gpc-progress-q4-q1-page:not([hidden])) .navwrap,
+body:has(#gpc-progress-q4-q1-page:not([hidden])) #subnav {
+  display: none !important;
+}
