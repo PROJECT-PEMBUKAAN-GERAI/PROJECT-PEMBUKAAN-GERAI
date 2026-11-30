@@ -3452,3 +3452,2762 @@ main:has(#map-page:not(.hidden)){
   top:-140px!important;
   height:calc(100% + 140px)!important;
 }
+/* GPC VISUAL REFRESH — CSS ONLY. No application logic/data selectors are changed. */
+:root{--gpc-navy:#12385d;--gpc-ink:#163653;--gpc-teal:#00a99f;--gpc-teal-dark:#087d83;--gpc-sky:#eaf5fc;--gpc-line:#d9e8f2;--gpc-muted:#617d95;--gpc-shadow:0 8px 22px rgba(22,67,103,.10)}
+body{background:radial-gradient(ellipse at 100% 0%,rgba(80,190,208,.13),transparent 34%),linear-gradient(135deg,#f5faff 0%,#eaf4fc 54%,#f8fbff 100%)!important;color:var(--gpc-ink)!important;font-family:Poppins,Inter,"Segoe UI",Arial,sans-serif!important}
+#project-page{padding:14px 18px 28px!important}
+#project-page .pagehead{border-bottom:1px solid var(--gpc-line)!important;padding:5px 0 13px!important;margin:0 0 15px!important}
+#project-page .pagehead h2{color:var(--gpc-navy)!important;font-size:clamp(20px,2vw,29px)!important;font-weight:850!important;letter-spacing:-.45px!important}
+#dashboard .notice.gpc-technical-note{display:none!important}
+#dashboard .kpis,#equipment-dashboard .kpis{gap:14px!important;margin:14px 0 18px!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}
+#dashboard .kpi,#equipment-dashboard .kpi{position:relative!important;overflow:hidden!important;min-height:112px!important;padding:19px 20px!important;border:1px solid rgba(208,226,240,.95)!important;border-radius:20px!important;background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(238,248,255,.94))!important;box-shadow:var(--gpc-shadow)!important;transition:transform .22s ease,box-shadow .22s ease!important}
+#dashboard .kpi:after,#equipment-dashboard .kpi:after{content:"";position:absolute;right:-24px;bottom:-40px;width:150px;height:90px;border-radius:50%;background:linear-gradient(120deg,rgba(0,169,159,.03),rgba(0,169,159,.16));transform:rotate(-15deg);pointer-events:none}
+#dashboard .kpi:hover,#equipment-dashboard .kpi:hover{transform:translateY(-3px)!important;box-shadow:0 12px 26px rgba(22,67,103,.14)!important}
+#dashboard .kpi-top,#equipment-dashboard .kpi-top{color:#315b79!important;font-size:12px!important;font-weight:750!important;letter-spacing:.35px!important;text-transform:uppercase!important;gap:10px!important}
+#dashboard .kpi-icon,#equipment-dashboard .kpi-icon{width:42px!important;height:42px!important;display:grid!important;place-items:center!important;border-radius:13px!important;background:#e1f4fb!important;font-size:22px!important}
+#dashboard .kpi strong,#equipment-dashboard .kpi strong{font-size:clamp(25px,2.6vw,36px)!important;color:var(--gpc-navy)!important;font-weight:850!important;letter-spacing:-.8px!important}
+#dashboard .kpi small,#equipment-dashboard .kpi small{color:var(--gpc-muted)!important;font-size:11px!important}
+#dashboard .grid2,#equipment-dashboard .grid2{gap:16px!important;grid-template-columns:1.15fr 1fr!important;margin-bottom:16px!important}
+#dashboard .card,#equipment-dashboard .card,#progress-opening .tablewrap{border:1px solid var(--gpc-line)!important;border-radius:20px!important;background:rgba(255,255,255,.94)!important;box-shadow:var(--gpc-shadow)!important;overflow:hidden!important}
+#dashboard .card,#equipment-dashboard .card{padding:19px 20px!important}
+#dashboard .card h3,#equipment-dashboard .card h3{font-size:17px!important;font-weight:800!important;color:var(--gpc-navy)!important;letter-spacing:-.2px!important;margin:0 0 6px!important}
+#dashboard .desc,#equipment-dashboard .desc{color:var(--gpc-muted)!important;font-size:12px!important}
+#dashboard .progressrow,#equipment-dashboard .progressrow{gap:12px!important;margin:13px 0!important;color:#315572!important;font-size:12px!important}
+#dashboard .bar,#equipment-dashboard .bar{height:12px!important;border-radius:20px!important;background:#e5f0f8!important;overflow:hidden!important}
+#dashboard .fill,#equipment-dashboard .fill{border-radius:20px!important;background:linear-gradient(90deg,#087f89,#13b9b0)!important;box-shadow:0 2px 8px rgba(0,169,159,.2)!important}
+#dashboard .fill.green,#equipment-dashboard .fill.green{background:linear-gradient(90deg,#079c87,#42c6ad)!important}
+#dashboard .fill.orange,#equipment-dashboard .fill.orange{background:linear-gradient(90deg,#f3a13b,#ffc16d)!important}
+#dashboard .fill.red,#equipment-dashboard .fill.red{background:linear-gradient(90deg,#db6a68,#f19b92)!important}
+#dashboard .filters,#equipment-dashboard .filters,#progress-opening .progress-filterbar{gap:10px!important;margin:12px 0 16px!important}
+#dashboard input,#dashboard select,#equipment-dashboard input,#equipment-dashboard select,#progress-opening select,#progress-opening input{min-height:42px!important;border:1px solid #d4e3ef!important;border-radius:11px!important;background:rgba(255,255,255,.96)!important;color:#244765!important;padding:10px 13px!important;box-shadow:0 2px 5px rgba(31,75,111,.035)!important;transition:border-color .18s,box-shadow .18s!important}
+#dashboard input:focus,#dashboard select:focus,#equipment-dashboard input:focus,#equipment-dashboard select:focus,#progress-opening select:focus,#progress-opening input:focus{outline:0!important;border-color:#54b9c2!important;box-shadow:0 0 0 3px rgba(0,169,159,.12)!important}
+#dashboard .btn,#equipment-dashboard .btn,#progress-opening .btn{border-radius:11px!important;font-weight:750!important;transition:transform .18s,box-shadow .18s,background .18s!important}
+#dashboard .btn:hover,#equipment-dashboard .btn:hover,#progress-opening .btn:hover{transform:translateY(-1px)!important;box-shadow:0 6px 14px rgba(20,80,112,.12)!important}
+#progress-opening .progress-summary{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:10px!important}
+#progress-opening .progress-summary>*{border:1px solid var(--gpc-line)!important;border-radius:14px!important;background:linear-gradient(145deg,#fff,#f5faff)!important;padding:13px!important;box-shadow:0 4px 12px rgba(22,67,103,.06)!important}
+#progress-opening .tablewrap{border-radius:16px!important;box-shadow:var(--gpc-shadow)!important}
+#progress-opening table{font-size:12px!important;color:#294d69!important}
+#progress-opening table thead th{position:sticky!important;top:0!important;z-index:3!important;background:linear-gradient(180deg,#edf7fc,#e4f1f9)!important;color:#244e6e!important;font-size:10px!important;font-weight:850!important;letter-spacing:.45px!important;text-transform:uppercase!important;border-bottom:1px solid #d4e5f0!important;padding:13px 11px!important}
+#progress-opening table tbody td{padding:11px!important;border-bottom:1px solid #edf2f7!important;vertical-align:middle!important}
+#progress-opening table tbody tr:nth-child(even){background:#f8fbfe!important}
+#progress-opening table tbody tr:hover{background:#eef8fb!important}
+#progress-opening .status,#progress-opening .pill{border-radius:999px!important;font-weight:750!important;padding:5px 9px!important}
+#summary{padding:0 0 18px!important}#summaryExactFrame{border:0!important;border-radius:18px!important;overflow:hidden!important;box-shadow:var(--gpc-shadow)!important;background:transparent!important}
+#equipmentFrame{border:1px solid var(--gpc-line)!important;border-radius:18px!important;box-shadow:var(--gpc-shadow)!important;background:#f3f8fc!important}
+@media(max-width:1050px){#dashboard .kpis,#equipment-dashboard .kpis{grid-template-columns:repeat(2,minmax(0,1fr))!important}#progress-opening .progress-summary{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:700px){#project-page{padding:10px!important}#dashboard .kpis,#equipment-dashboard .kpis{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}#dashboard .kpi,#equipment-dashboard .kpi{min-height:94px!important;padding:13px!important;border-radius:15px!important}#dashboard .grid2,#equipment-dashboard .grid2{grid-template-columns:1fr!important}#progress-opening .progress-summary{grid-template-columns:repeat(2,minmax(0,1fr))!important}#progress-opening .progress-filterbar{grid-template-columns:1fr 1fr!important}#progress-opening .progress-filterbar input{grid-column:1/-1!important}#progress-opening .tablewrap{overflow:auto!important}}
+
+
+/* GPC Dashboard visual refinement: dynamic doughnut chart for Opening & Equipment */
+.gpc-donut-layout{display:grid;grid-template-columns:minmax(150px,190px) minmax(0,1fr);align-items:center;justify-content:center;gap:clamp(14px,2vw,28px);width:100%;min-height:190px;padding:4px 8px;box-sizing:border-box}
+.gpc-donut{width:clamp(150px,15vw,190px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;position:relative;flex:0 0 auto;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6),0 5px 16px rgba(22,55,85,.08)}
+.gpc-donut-hole{width:58%;height:58%;border-radius:50%;background:linear-gradient(145deg,#fff,#f4f8fc);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 2px 9px rgba(23,55,84,.08);color:#12345a}
+.gpc-donut-hole strong{font-size:clamp(23px,2.1vw,32px);font-weight:850;line-height:1.05;letter-spacing:-.7px}
+.gpc-donut-hole span{font-size:10px;font-weight:700;letter-spacing:.6px;color:#58718b;margin-top:4px}
+.gpc-donut-legend{display:flex;flex-direction:column;gap:13px;min-width:0}
+.gpc-donut-legend-row{display:grid;grid-template-columns:12px minmax(0,1fr) auto;align-items:center;column-gap:9px;row-gap:2px;color:#183553;font-size:12px;font-weight:700}
+.gpc-donut-legend-row>i{width:11px;height:24px;border-radius:4px;grid-row:span 2;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.gpc-donut-legend-row>strong{font-size:15px;font-weight:850;color:#102f50;text-align:right;font-variant-numeric:tabular-nums}
+.gpc-donut-legend-row>small{grid-column:2/4;color:#67809a;font-size:11px;font-weight:500}
+#dashboard .dashboard-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;gap:14px}
+#dashboard .dashboard-grid>.card{min-width:0;min-height:225px;padding:17px 18px;border:1px solid #dce8f2;border-radius:18px;background:linear-gradient(155deg,#fff 0%,#f8fbff 100%);box-shadow:0 7px 20px rgba(22,58,88,.09)}
+#dashboard .dashboard-grid>.card h3{font-size:17px;color:#12345a;margin-bottom:5px}
+#dashboard .dashboard-grid>.card .muted{font-size:10px;letter-spacing:.35px;color:#6b8298}
+#equipmentDashContent .eq-main{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:stretch!important}
+#equipmentDashContent .eq-card{height:auto!important;min-height:225px!important;max-height:none!important;padding:17px 18px!important;border:1px solid #dce8f2!important;border-radius:18px!important;background:linear-gradient(155deg,#fff 0%,#f8fbff 100%)!important;box-shadow:0 7px 20px rgba(22,58,88,.09)!important;overflow:visible!important}
+#equipmentDashContent .eq-card h3{font-size:16px!important;color:#12345a!important;margin-bottom:5px!important}
+#equipmentDashContent .eq-card .eq-caption{font-size:10px!important;letter-spacing:.25px!important;color:#6b8298!important}
+@media(max-width:760px){.gpc-donut-layout{grid-template-columns:minmax(118px,145px) minmax(0,1fr);gap:12px;min-height:150px;padding:4px 0}.gpc-donut{width:clamp(118px,35vw,145px)}.gpc-donut-legend{gap:9px}.gpc-donut-legend-row{font-size:10px;column-gap:6px}.gpc-donut-legend-row>strong{font-size:13px}.gpc-donut-legend-row>small{font-size:9px}#dashboard .dashboard-grid{grid-template-columns:1fr}#equipmentDashContent .eq-main{grid-template-columns:1fr!important}#equipmentDashContent .eq-card{min-height:205px!important}}
+@media(max-width:430px){.gpc-donut-layout{grid-template-columns:112px minmax(0,1fr);gap:9px}.gpc-donut{width:112px}.gpc-donut-hole strong{font-size:21px}.gpc-donut-legend-row{font-size:9px}}
+
+
+/* GPC dashboard charts: reveal complete doughnut and show per-store progress as horizontal bars */
+#dashboard .dashboard-grid>.card,
+#equipmentDashContent .eq-card{
+  height:auto!important;
+  min-height:250px!important;
+  max-height:none!important;
+  overflow:visible!important;
+  box-sizing:border-box!important;
+}
+#dashboard .dashboard-grid>.card .gpc-donut-layout,
+#equipmentDashContent .eq-card .gpc-donut-layout{
+  min-height:190px!important;
+  height:auto!important;
+  overflow:visible!important;
+  align-items:center!important;
+  padding:8px 6px!important;
+}
+#dashboard .dashboard-grid>.card:has(.gpc-donut-layout),
+#equipmentDashContent .eq-card:has(.gpc-donut-layout){
+  min-height:260px!important;
+}
+.gpc-store-bar-grid{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:11px!important;
+  margin-top:12px!important;
+}
+.gpc-store-bar-row{
+  min-width:0!important;
+  padding:11px 12px!important;
+  border:1px solid #dce8f2!important;
+  border-radius:12px!important;
+  background:linear-gradient(150deg,#fff,#f7fbff)!important;
+  box-shadow:0 3px 10px rgba(22,58,88,.055)!important;
+}
+.gpc-store-bar-head{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:8px!important;
+  margin-bottom:8px!important;
+  color:#173b5b!important;
+  font-size:12px!important;
+}
+.gpc-store-bar-head strong{
+  min-width:0!important;
+  overflow-wrap:anywhere!important;
+  font-size:11px!important;
+  font-weight:800!important;
+}
+.gpc-store-bar-head b{
+  flex:0 0 auto!important;
+  font-size:12px!important;
+  font-weight:850!important;
+  font-variant-numeric:tabular-nums!important;
+}
+.gpc-store-bar-track{
+  width:100%!important;
+  height:12px!important;
+  overflow:hidden!important;
+  border-radius:99px!important;
+  background:#e8f0f7!important;
+  box-shadow:inset 0 1px 2px rgba(20,55,85,.06)!important;
+}
+.gpc-store-bar-track>i{
+  display:block!important;
+  height:100%!important;
+  min-width:0!important;
+  border-radius:99px!important;
+  transition:width .35s ease!important;
+}
+.gpc-store-bar-foot{
+  display:flex!important;
+  flex-direction:column!important;
+  gap:6px!important;
+  margin-top:8px!important;
+  color:#607990!important;
+  font-size:9px!important;
+}
+.gpc-store-bar-foot>span:first-child{
+  color:#315572!important;
+  font-weight:800!important;
+  letter-spacing:.2px!important;
+}
+.gpc-store-bar-foot>span:last-child{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  gap:5px 9px!important;
+}
+.gpc-store-bar-foot em{
+  display:inline-flex!important;
+  align-items:center!important;
+  gap:4px!important;
+  color:#607990!important;
+  font-size:9px!important;
+  font-style:normal!important;
+  white-space:nowrap!important;
+}
+.gpc-store-bar-foot em i{
+  display:inline-block!important;
+  width:6px!important;
+  height:6px!important;
+  border-radius:50%!important;
+}
+#equipmentDashContent .eq-store-list{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:11px!important;
+}
+@media(max-width:1000px){
+  .gpc-store-bar-grid,#equipmentDashContent .eq-store-list{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:650px){
+  .gpc-store-bar-grid,#equipmentDashContent .eq-store-list{grid-template-columns:1fr!important}
+  #dashboard .dashboard-grid>.card:has(.gpc-donut-layout),
+  #equipmentDashContent .eq-card:has(.gpc-donut-layout){min-height:235px!important}
+}
+
+/* GPC Gantt spacing adjustment — apply 4px only while either Gantt view is active */
+#project-page:has(#gantt:not(.hidden)),
+#project-page:has(#equipment-gantt:not(.hidden)){padding:4px!important}
+#gantt .gantt-card,
+#equipmentGanttContent{padding:4px!important;box-sizing:border-box!important}
+@media(max-width:700px){
+  #project-page:has(#gantt:not(.hidden)),
+  #project-page:has(#equipment-gantt:not(.hidden)){padding:4px!important}
+}
+
+
+/* GPC VISUAL ONLY — dashboard KPI placement and Gantt spacing */
+#dashboard .opening-overall-card{min-height:330px!important;display:flex!important;flex-direction:column!important;gap:0!important}
+#dashboard .opening-overall-card>h3{margin-bottom:4px!important}
+#dashboard .opening-overall-card>.muted{margin-bottom:7px!important}
+#dashboard .opening-kpis-in-card{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important;margin:5px 0 13px!important;width:100%!important}
+#dashboard .opening-kpis-in-card>.opening-kpi{display:flex!important;align-items:center!important;gap:8px!important;min-width:0!important;min-height:76px!important;height:auto!important;padding:9px!important;margin:0!important;border:1px solid #d6e5f1!important;border-radius:12px!important;background:linear-gradient(145deg,#fff 0%,#f1faff 100%)!important;box-shadow:0 2px 8px rgba(20,57,88,.06)!important;box-sizing:border-box!important}
+#dashboard .opening-kpis-in-card .kpi-icon{width:32px!important;height:32px!important;min-width:32px!important;flex:0 0 32px!important;font-size:18px!important}
+#dashboard .opening-kpis-in-card .kpi-copy{min-width:0!important}
+#dashboard .opening-kpis-in-card .kpi-copy small{display:block!important;font-size:8px!important;line-height:1.15!important;overflow-wrap:anywhere!important}
+#dashboard .opening-kpis-in-card .kpi-copy strong{display:block!important;font-size:19px!important;line-height:1.05!important;overflow-wrap:anywhere!important}
+#dashboard .opening-overall-card .opening-progress-head{margin-top:1px!important}
+#dashboard .dashboard-grid>.opening-overall-card{min-height:330px!important}
+@media(max-width:900px){#dashboard .opening-kpis-in-card{grid-template-columns:repeat(2,minmax(0,1fr))!important}#dashboard .opening-overall-card{min-height:0!important}}
+@media(max-width:700px){#dashboard .opening-kpis-in-card{gap:7px!important}#dashboard .opening-kpis-in-card>.opening-kpi{min-height:66px!important;padding:8px!important}}
+/* Gantt: jarak luar 4px dan padding panel dalam 4px untuk kedua modul */
+#project-page:has(#gantt:not(.hidden)),#project-page:has(#equipment-gantt:not(.hidden)){padding:4px!important}
+#gantt .gantt-card,#equipmentGanttContent{padding:4px!important;box-sizing:border-box!important}
+@media(max-width:700px){#project-page:has(#gantt:not(.hidden)),#project-page:has(#equipment-gantt:not(.hidden)){padding:4px!important}#gantt .gantt-card,#equipmentGanttContent{padding:4px!important}}
+
+
+/* GPC requested dashboard refinements — visual only */
+@media(min-width:761px){
+  #dashboard .dashboard-grid>.opening-overall-card,
+  #dashboard .dashboard-grid>.card:has(.gpc-donut-layout),
+  #equipmentDashContent .eq-main>.eq-overall-card,
+  #equipmentDashContent .eq-main>.eq-card:has(.gpc-donut-layout){
+    height:280px!important;
+    min-height:280px!important;
+    max-height:280px!important;
+    box-sizing:border-box!important;
+    overflow:visible!important;
+  }
+}
+#dashboard .opening-overall-card{
+  min-height:280px!important;
+  height:280px!important;
+  gap:0!important;
+}
+#dashboard .opening-kpis-in-card{
+  grid-template-columns:repeat(4,100px)!important;
+  justify-content:start!important;
+  gap:8px!important;
+  margin:5px 0 10px!important;
+}
+#dashboard .opening-kpis-in-card>.opening-kpi{
+  width:100px!important;
+  min-width:100px!important;
+  max-width:100px!important;
+  height:50px!important;
+  min-height:50px!important;
+  max-height:50px!important;
+  padding:5px 6px!important;
+  gap:5px!important;
+  border-radius:10px!important;
+}
+#dashboard .opening-kpis-in-card .kpi-icon{
+  width:25px!important;height:25px!important;min-width:25px!important;flex:0 0 25px!important;font-size:15px!important;
+}
+#dashboard .opening-kpis-in-card .kpi-copy small{font-size:7px!important;line-height:1.05!important}
+#dashboard .opening-kpis-in-card .kpi-copy strong{font-size:15px!important;line-height:1.05!important}
+#dashboard .opening-overall-card>h3{font-size:20px!important;line-height:1.2!important;margin:0 0 3px!important}
+#dashboard .opening-overall-card>.muted{font-size:10px!important;line-height:1.2!important;margin:0 0 5px!important}
+#dashboard .opening-progress-head{font-size:12px!important;line-height:1.2!important;margin:2px 0 4px!important}
+#dashboard .opening-status-summary{font-size:9px!important;line-height:1.25!important;margin:5px 0 0!important;white-space:normal!important}
+#dashboard .dashboard-grid>.card:has(.gpc-donut-layout){height:280px!important;min-height:280px!important;max-height:280px!important}
+#dashboard .gpc-donut-layout{min-height:205px!important;height:205px!important}
+#dashboard .gpc-donut-legend{gap:9px!important}
+#dashboard .gpc-donut-legend-row{font-size:10px!important;column-gap:7px!important}
+#dashboard .gpc-donut-legend-row>strong{font-size:13px!important}
+#dashboard .gpc-donut-legend-row>small{font-size:9px!important}
+
+/* Equipment dashboard: same panel and KPI dimensions */
+#equipmentDashContent .eq-main>.eq-overall-card,
+#equipmentDashContent .eq-main>.eq-card:has(.gpc-donut-layout){
+  height:280px!important;min-height:280px!important;max-height:280px!important;
+  box-sizing:border-box!important;overflow:visible!important;
+}
+#equipmentDashContent .eq-overview{
+  grid-template-columns:repeat(4,100px)!important;
+  justify-content:start!important;
+  gap:8px!important;
+  margin:5px 0 10px!important;
+}
+#equipmentDashContent .eq-overview .eq-kpi{
+  width:100px!important;min-width:100px!important;max-width:100px!important;
+  height:50px!important;min-height:50px!important;max-height:50px!important;
+  padding:5px 6px!important;gap:5px!important;border-radius:10px!important;
+}
+#equipmentDashContent .eq-overview .eq-icon{
+  width:25px!important;height:25px!important;min-width:25px!important;flex:0 0 25px!important;font-size:15px!important;
+}
+#equipmentDashContent .eq-overview .eq-kpi small{font-size:7px!important;line-height:1.05!important}
+#equipmentDashContent .eq-overview .eq-kpi strong{font-size:15px!important;line-height:1.05!important}
+#equipmentDashContent .eq-overall-card h3{font-size:20px!important;line-height:1.2!important;margin-bottom:3px!important}
+#equipmentDashContent .eq-overall-card .eq-caption{font-size:10px!important;line-height:1.2!important;margin-bottom:5px!important}
+#equipmentDashContent .eq-overall-card>div[style*="justify-content:space-between"]{font-size:12px!important;margin:2px 0 4px!important}
+#equipmentDashContent .eq-overallbar{height:8px!important;min-height:8px!important;margin:4px 0!important}
+#equipmentDashContent .eq-overall-card>small{font-size:9px!important;line-height:1.25!important;max-height:none!important;overflow:visible!important}
+#equipmentDashContent .eq-card:has(.gpc-donut-layout) .gpc-donut-layout{min-height:205px!important;height:205px!important}
+
+/* Progress per gerai: display as a true horizontal bar chart, not separate cards */
+.gpc-store-bar-grid{
+  display:flex!important;
+  flex-direction:column!important;
+  gap:7px!important;
+  margin-top:10px!important;
+}
+.gpc-store-bar-row{
+  display:grid!important;
+  grid-template-columns:minmax(135px,210px) minmax(100px,1fr) minmax(190px,auto)!important;
+  align-items:center!important;
+  column-gap:12px!important;
+  row-gap:0!important;
+  padding:7px 10px!important;
+  border:1px solid #e1ebf4!important;
+  border-radius:9px!important;
+  background:linear-gradient(90deg,#fff,#f8fbfe)!important;
+  box-shadow:none!important;
+}
+.gpc-store-bar-head{grid-column:1;grid-row:1;margin:0!important;min-width:0!important}
+.gpc-store-bar-head strong{font-size:11px!important;white-space:normal!important}
+.gpc-store-bar-head b{font-size:12px!important}
+.gpc-store-bar-track{grid-column:2;grid-row:1;height:11px!important}
+.gpc-store-bar-foot{grid-column:3;grid-row:1;margin:0!important;gap:3px!important;min-width:0!important}
+.gpc-store-bar-foot>span:first-child{font-size:9px!important;white-space:nowrap!important}
+.gpc-store-bar-foot>span:last-child{gap:3px 6px!important;flex-wrap:wrap!important}
+.gpc-store-bar-foot em{font-size:8px!important;gap:3px!important}
+.gpc-store-bar-foot em i{width:5px!important;height:5px!important}
+#equipmentDashContent .eq-store-summary{padding:14px!important}
+#equipmentDashContent .eq-store-summary .gpc-store-bar-grid{display:flex!important;flex-direction:column!important;gap:7px!important}
+#equipmentDashContent .eq-store-summary .gpc-store-bar-row{grid-template-columns:minmax(135px,210px) minmax(100px,1fr) minmax(190px,auto)!important}
+@media(max-width:900px){
+  #dashboard .opening-kpis-in-card,#equipmentDashContent .eq-overview{grid-template-columns:repeat(4,100px)!important}
+  #dashboard .opening-overall-card,#equipmentDashContent .eq-main>.eq-overall-card{height:auto!important;min-height:280px!important;max-height:none!important}
+  #dashboard .dashboard-grid>.card:has(.gpc-donut-layout),#equipmentDashContent .eq-main>.eq-card:has(.gpc-donut-layout){height:auto!important;min-height:280px!important;max-height:none!important}
+  .gpc-store-bar-row,#equipmentDashContent .eq-store-summary .gpc-store-bar-row{
+    grid-template-columns:minmax(0,1fr) auto!important;row-gap:6px!important;
+  }
+  .gpc-store-bar-track{grid-column:1/-1!important;grid-row:2!important}
+  .gpc-store-bar-foot{grid-column:1/-1!important;grid-row:3!important}
+}
+@media(max-width:600px){
+  #dashboard .opening-kpis-in-card,#equipmentDashContent .eq-overview{grid-template-columns:repeat(2,100px)!important}
+}
+
+
+/* GPC final adjustment per user: panel 300px, KPI 50x100, matching theme */
+@media(min-width:761px){
+  #dashboard .dashboard-grid>.opening-overall-card,
+  #dashboard .dashboard-grid>.card:has(.gpc-donut-layout),
+  #equipmentDashContent .eq-main>.eq-overall-card,
+  #equipmentDashContent .eq-main>.eq-card:has(.gpc-donut-layout){
+    height:300px!important;min-height:300px!important;max-height:300px!important;
+  }
+}
+#dashboard .opening-overall-card,
+#equipmentDashContent .eq-main>.eq-overall-card{
+  min-height:300px!important;
+}
+#dashboard .opening-overall-card>h3,
+#equipmentDashContent .eq-overall-card>h3{
+  font-size:22px!important;
+  line-height:1.2!important;
+  font-weight:850!important;
+  margin:0 0 5px!important;
+  letter-spacing:-.25px!important;
+}
+#dashboard .opening-overall-card>.muted,
+#equipmentDashContent .eq-overall-card .eq-caption{
+  font-size:11px!important;
+  line-height:1.25!important;
+  margin:0 0 8px!important;
+}
+/* Match all four Equipment KPI cards to Opening KPI theme */
+#equipmentDashContent .eq-overview .eq-kpi{
+  background:linear-gradient(145deg,#ffffff 0%,#f1faff 100%)!important;
+  border:1px solid #d6e5f1!important;
+  box-shadow:0 2px 8px rgba(20,57,88,.06)!important;
+  border-radius:10px!important;
+}
+#equipmentDashContent .eq-overview .eq-icon{
+  background:linear-gradient(145deg,#e5f5fb,#d8eef7)!important;
+  color:#123b5e!important;
+  border:1px solid #d4eaf4!important;
+  border-radius:9px!important;
+}
+/* Keep the compact KPI dimensions requested */
+#dashboard .opening-kpis-in-card>.opening-kpi,
+#equipmentDashContent .eq-overview .eq-kpi{
+  width:100px!important;min-width:100px!important;max-width:100px!important;
+  height:50px!important;min-height:50px!important;max-height:50px!important;
+}
+#dashboard .opening-overall-card .opening-progress-head,
+#equipmentDashContent .eq-overall-card>div[style*="justify-content:space-between"]{
+  font-size:13px!important;font-weight:850!important;
+}
+#dashboard .opening-status-summary,
+#equipmentDashContent .eq-overall-card>small{
+  font-size:9px!important;line-height:1.3!important;
+  white-space:normal!important;max-height:none!important;overflow:visible!important;
+}
+@media(max-width:760px){
+  #dashboard .opening-overall-card,
+  #equipmentDashContent .eq-main>.eq-overall-card,
+  #dashboard .dashboard-grid>.card:has(.gpc-donut-layout),
+  #equipmentDashContent .eq-main>.eq-card:has(.gpc-donut-layout){
+    height:auto!important;min-height:0!important;max-height:none!important;
+  }
+}
+
+
+/* GPC FINAL: equal 300px dashboard panels, balanced KPI row, remove duplicated status line */
+@media (min-width: 761px) {
+  #dashboard .dashboard-grid > .opening-overall-card,
+  #dashboard .dashboard-grid > .card:has(.gpc-donut-layout),
+  #equipmentDashContent .eq-main > .eq-overall-card,
+  #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) {
+    height: 300px !important;
+    min-height: 300px !important;
+    max-height: 300px !important;
+    align-self: stretch !important;
+    box-sizing: border-box !important;
+  }
+}
+
+/* Both dashboard KPI rows: four equal-width cards, same 50px height */
+#dashboard .opening-kpis-in-card,
+#equipmentDashContent .eq-overview {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 8px !important;
+  width: 100% !important;
+  margin: 6px 0 10px !important;
+  box-sizing: border-box !important;
+}
+#dashboard .opening-kpis-in-card > .opening-kpi,
+#equipmentDashContent .eq-overview > .eq-kpi {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: 50px !important;
+  min-height: 50px !important;
+  max-height: 50px !important;
+  padding: 5px 8px !important;
+  gap: 7px !important;
+  display: flex !important;
+  align-items: center !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+#dashboard .opening-kpis-in-card .kpi-icon,
+#equipmentDashContent .eq-overview .eq-icon {
+  width: 26px !important;
+  height: 26px !important;
+  min-width: 26px !important;
+  flex: 0 0 26px !important;
+  font-size: 15px !important;
+}
+#dashboard .opening-kpis-in-card .kpi-copy,
+#equipmentDashContent .eq-overview .eq-kpi > div {
+  min-width: 0 !important;
+}
+#dashboard .opening-kpis-in-card .kpi-copy small,
+#equipmentDashContent .eq-overview .eq-kpi small {
+  display: block !important;
+  font-size: 8px !important;
+  line-height: 1.05 !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+}
+#dashboard .opening-kpis-in-card .kpi-copy strong,
+#equipmentDashContent .eq-overview .eq-kpi strong {
+  display: block !important;
+  font-size: 17px !important;
+  line-height: 1.05 !important;
+  white-space: nowrap !important;
+}
+
+/* Make panel heading proportionate to KPI cards */
+#dashboard .opening-overall-card > h3,
+#equipmentDashContent .eq-overall-card > h3 {
+  font-size: 22px !important;
+  line-height: 1.2 !important;
+  font-weight: 850 !important;
+  margin: 0 0 5px !important;
+}
+#dashboard .opening-overall-card > .muted,
+#equipmentDashContent .eq-overall-card .eq-caption {
+  font-size: 11px !important;
+  line-height: 1.25 !important;
+  margin: 0 0 7px !important;
+}
+#dashboard .opening-overall-card .opening-progress-head,
+#equipmentDashContent .eq-overall-card > div[style*="justify-content:space-between"] {
+  font-size: 13px !important;
+  font-weight: 850 !important;
+}
+
+/* Remove the repeated status-count sentence: these counts are already in the donut legend */
+#dashboard .opening-status-summary,
+#equipmentDashContent .eq-overall-card > small {
+  display: none !important;
+}
+
+/* Keep the Equipment KPI cards visually identical to Opening */
+#equipmentDashContent .eq-overview > .eq-kpi {
+  background: linear-gradient(145deg, #ffffff 0%, #f1faff 100%) !important;
+  border: 1px solid #d6e5f1 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 2px 8px rgba(20,57,88,.06) !important;
+}
+#equipmentDashContent .eq-overview .eq-icon {
+  background: linear-gradient(145deg, #e5f5fb, #d8eef7) !important;
+  color: #123b5e !important;
+  border: 1px solid #d4eaf4 !important;
+  border-radius: 9px !important;
+}
+
+/* Monitoring label: use a little more width, keep existing button height */
+@media (max-width: 600px) {
+  .top .mainnav button#nav-dashboard {
+    flex: 1.18 1 0 !important;
+    min-width: 94px !important;
+    white-space: nowrap !important;
+    gap: 4px !important;
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+    font-size: 8px !important;
+  }
+  .top .mainnav button#nav-dashboard .nav-icon {
+    width: 19px !important;
+    height: 19px !important;
+    min-width: 19px !important;
+    flex: 0 0 19px !important;
+  }
+}
+
+@media (max-width: 760px) {
+  #dashboard .dashboard-grid > .opening-overall-card,
+  #dashboard .dashboard-grid > .card:has(.gpc-donut-layout),
+  #equipmentDashContent .eq-main > .eq-overall-card,
+  #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+  }
+  #dashboard .opening-kpis-in-card,
+  #equipmentDashContent .eq-overview {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+
+/* Dashboard Pembukaan — visual disamakan dengan referensi dashboard */
+@media(min-width:901px){
+ #dashboard .dashboard-grid{grid-template-columns:minmax(0,1.28fr) minmax(0,1fr)!important;gap:12px!important}
+ #dashboard .opening-overall-card,
+ #dashboard .dashboard-grid>.card:has(.gpc-donut-layout){height:320px!important;min-height:320px!important;max-height:320px!important;box-sizing:border-box!important}
+ #dashboard .opening-overall-card{padding:16px 18px!important;background:linear-gradient(145deg,#fff 0%,#f6fbff 100%)!important;border:1px solid #d3e5f3!important;border-radius:20px!important;box-shadow:0 5px 16px rgba(24,68,101,.10)!important}
+ #dashboard .dashboard-grid>.card:has(.gpc-donut-layout){padding:16px 18px!important;border:1px solid #d3e5f3!important;border-radius:20px!important;background:linear-gradient(145deg,#fff 0%,#f6fbff 100%)!important;box-shadow:0 5px 16px rgba(24,68,101,.10)!important}
+ #dashboard .opening-overall-card>h3,#dashboard .dashboard-grid>.card:has(.gpc-donut-layout)>h3{font-size:24px!important;line-height:1.2!important;font-weight:850!important;color:#12395f!important;margin:0 0 4px!important}
+ #dashboard .opening-overall-card>.muted,#dashboard .dashboard-grid>.card:has(.gpc-donut-layout)>.muted{font-size:14px!important;line-height:1.25!important;color:#426481!important;margin:0 0 16px!important}
+ #dashboard .opening-kpis-in-card{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:10px!important;width:100%!important;margin:0!important}
+ #dashboard .opening-kpis-in-card>.opening-kpi{display:flex!important;align-items:center!important;gap:10px!important;min-width:0!important;width:100%!important;height:150px!important;min-height:150px!important;max-height:150px!important;padding:14px!important;box-sizing:border-box!important;border:1px solid #b9dfdc!important;border-radius:15px!important;background:linear-gradient(145deg,#fff 0%,#e8fbf8 72%,#b8f2eb 100%)!important;box-shadow:0 3px 10px rgba(14,91,105,.10)!important;overflow:hidden!important;position:relative!important}
+ #dashboard .opening-kpis-in-card>.opening-kpi:after{content:"";position:absolute;right:-10px;bottom:-25px;width:90px;height:60px;border-radius:60% 0 0 0;background:linear-gradient(135deg,rgba(13,190,170,.08),rgba(28,221,183,.34));pointer-events:none}
+ #dashboard .opening-kpis-in-card .kpi-icon{width:48px!important;height:48px!important;min-width:48px!important;flex:0 0 48px!important;font-size:27px!important;border-radius:12px!important}
+ #dashboard .opening-kpis-in-card .kpi-copy small{font-size:13px!important;line-height:1.18!important;font-weight:800!important;color:#12395f!important}
+ #dashboard .opening-kpis-in-card .kpi-copy strong{font-size:34px!important;line-height:1.08!important;font-weight:900!important;color:#12395f!important}
+ #dashboard .gpc-donut-layout{height:240px!important;min-height:240px!important}
+ #dashboard .opening-store-card{margin-top:12px!important;padding:16px 18px!important;border:1px solid #d3e5f3!important;border-radius:20px!important;box-shadow:0 5px 16px rgba(24,68,101,.10)!important}
+ #dashboard .opening-store-card>h3{font-size:24px!important;color:#12395f!important}
+}
+@media(max-width:900px){
+ #dashboard .opening-kpis-in-card{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ #dashboard .opening-kpis-in-card>.opening-kpi{height:120px!important;min-height:120px!important;max-height:120px!important}
+ #dashboard .opening-overall-card,#dashboard .dashboard-grid>.card:has(.gpc-donut-layout){height:auto!important;min-height:280px!important;max-height:none!important}
+}
+@media(max-width:620px){
+ #dashboard .opening-kpis-in-card>.opening-kpi{height:100px!important;min-height:100px!important;max-height:100px!important;padding:10px!important}
+ #dashboard .opening-kpis-in-card .kpi-copy strong{font-size:26px!important}
+}
+
+
+/* FINAL DASHBOARD MATCH — visual only, both dashboards */
+@media (min-width: 901px) {
+  #dashboard .dashboard-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 55fr) minmax(0, 45fr) !important;
+    gap: 12px !important;
+    align-items: stretch !important;
+  }
+  #dashboard .dashboard-grid > .opening-overall-card,
+  #dashboard .dashboard-grid > .card:has(.gpc-donut-layout),
+  #equipmentDashContent .eq-main > .eq-overall-card,
+  #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) {
+    height: 300px !important;
+    min-height: 300px !important;
+    max-height: 300px !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+  }
+  #equipmentDashContent .eq-main {
+    display: grid !important;
+    grid-template-columns: minmax(0, 55fr) minmax(0, 45fr) !important;
+    gap: 12px !important;
+    align-items: stretch !important;
+  }
+}
+
+/* Equal KPI cards: same 4-column layout and 120px height */
+#dashboard .opening-overall-card,
+#equipmentDashContent .eq-overall-card {
+  padding: 16px 18px !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+#dashboard .opening-kpis-in-card,
+#equipmentDashContent .eq-overview {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 10px !important;
+  width: 100% !important;
+  margin: 12px 0 0 !important;
+  box-sizing: border-box !important;
+}
+#dashboard .opening-kpis-in-card > .opening-kpi,
+#equipmentDashContent .eq-overview > .eq-kpi {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  height: 120px !important;
+  min-height: 120px !important;
+  max-height: 120px !important;
+  padding: 12px !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  border: 1px solid #b9dfdc !important;
+  border-radius: 15px !important;
+  background: linear-gradient(145deg, #ffffff 0%, #e8fbf8 72%, #b8f2eb 100%) !important;
+  box-shadow: 0 3px 10px rgba(14,91,105,.10) !important;
+  overflow: hidden !important;
+  position: relative !important;
+}
+#dashboard .opening-kpis-in-card > .opening-kpi::after,
+#equipmentDashContent .eq-overview > .eq-kpi::after {
+  content: "" !important;
+  position: absolute !important;
+  right: -10px !important;
+  bottom: -25px !important;
+  width: 90px !important;
+  height: 60px !important;
+  border-radius: 60% 0 0 0 !important;
+  background: linear-gradient(135deg, rgba(13,190,170,.08), rgba(28,221,183,.34)) !important;
+  pointer-events: none !important;
+}
+#dashboard .opening-kpis-in-card .kpi-icon,
+#equipmentDashContent .eq-overview .eq-icon {
+  display: grid !important;
+  place-items: center !important;
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 44px !important;
+  flex: 0 0 44px !important;
+  font-size: 25px !important;
+  border-radius: 11px !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+#dashboard .opening-kpis-in-card .kpi-copy,
+#equipmentDashContent .eq-overview .eq-kpi > div {
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+#dashboard .opening-kpis-in-card .kpi-copy small,
+#equipmentDashContent .eq-overview .eq-kpi small {
+  display: block !important;
+  font-size: 12px !important;
+  line-height: 1.18 !important;
+  font-weight: 800 !important;
+  color: #12395f !important;
+  white-space: normal !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+}
+#dashboard .opening-kpis-in-card .kpi-copy strong,
+#equipmentDashContent .eq-overview .eq-kpi strong {
+  display: block !important;
+  margin-top: 3px !important;
+  font-size: 33px !important;
+  line-height: 1.05 !important;
+  font-weight: 900 !important;
+  color: #12395f !important;
+  white-space: nowrap !important;
+  letter-spacing: -1px !important;
+}
+#dashboard .opening-kpis-in-card > .opening-kpi:nth-child(4) .kpi-copy strong,
+#equipmentDashContent .eq-overview > .eq-kpi:nth-child(4) strong {
+  font-size: 26px !important;
+  letter-spacing: -1.1px !important;
+}
+
+/* Matching heading and donut panel */
+#dashboard .opening-overall-card > h3,
+#equipmentDashContent .eq-overall-card > h3,
+#dashboard .dashboard-grid > .card:has(.gpc-donut-layout) > h3,
+#equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) > h3 {
+  font-size: 24px !important;
+  line-height: 1.2 !important;
+  font-weight: 850 !important;
+  color: #12395f !important;
+  margin: 0 0 4px !important;
+}
+#dashboard .opening-overall-card > .muted,
+#equipmentDashContent .eq-overall-card > .eq-caption,
+#dashboard .dashboard-grid > .card:has(.gpc-donut-layout) > .muted,
+#equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) > .eq-caption {
+  font-size: 14px !important;
+  line-height: 1.25 !important;
+  color: #426481 !important;
+  margin: 0 0 8px !important;
+}
+#dashboard .dashboard-grid > .card:has(.gpc-donut-layout),
+#equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) {
+  padding: 16px 18px !important;
+  box-sizing: border-box !important;
+}
+#dashboard .gpc-donut-layout,
+#equipmentDashContent .gpc-donut-layout {
+  display: grid !important;
+  grid-template-columns: minmax(150px, 1fr) minmax(0, 1.2fr) !important;
+  align-items: center !important;
+  gap: 16px !important;
+  height: 220px !important;
+  min-height: 220px !important;
+}
+#dashboard .gpc-donut,
+#equipmentDashContent .gpc-donut {
+  width: 190px !important;
+  height: 190px !important;
+  max-width: 100% !important;
+  justify-self: center !important;
+}
+#dashboard .gpc-donut-legend,
+#equipmentDashContent .gpc-donut-legend {
+  min-width: 0 !important;
+  gap: 9px !important;
+}
+#dashboard .gpc-donut-legend-row,
+#equipmentDashContent .gpc-donut-legend-row {
+  display: grid !important;
+  grid-template-columns: 10px minmax(0,1fr) auto !important;
+  align-items: center !important;
+  column-gap: 7px !important;
+  font-size: 10px !important;
+  min-width: 0 !important;
+}
+#dashboard .gpc-donut-legend-row > span,
+#equipmentDashContent .gpc-donut-legend-row > span {
+  overflow-wrap: anywhere !important;
+}
+#dashboard .gpc-donut-legend-row > strong,
+#equipmentDashContent .gpc-donut-legend-row > strong {
+  font-size: 13px !important;
+}
+#dashboard .gpc-donut-legend-row > small,
+#equipmentDashContent .gpc-donut-legend-row > small {
+  grid-column: 2 / 4 !important;
+  font-size: 9px !important;
+}
+
+/* Equipment Progress Per Gerai: actual horizontal bars, sorted high to low */
+#equipmentDashContent .eq-store-summary .gpc-store-bar-grid {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+  margin-top: 10px !important;
+  width: 100% !important;
+}
+#equipmentDashContent .eq-store-summary .gpc-store-bar-row {
+  display: grid !important;
+  grid-template-columns: minmax(135px, 210px) minmax(100px, 1fr) minmax(190px, auto) !important;
+  align-items: center !important;
+  column-gap: 12px !important;
+  row-gap: 0 !important;
+  min-width: 0 !important;
+  padding: 7px 10px !important;
+  border: 1px solid #e1ebf4 !important;
+  border-radius: 9px !important;
+  background: linear-gradient(90deg, #ffffff, #f8fbfe) !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+#equipmentDashContent .eq-store-summary .gpc-store-bar-head {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 6px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+#equipmentDashContent .eq-store-summary .gpc-store-bar-head strong {
+  font-size: 11px !important;
+  line-height: 1.2 !important;
+  overflow-wrap: anywhere !important;
+}
+#equipmentDashContent .eq-store-summary .gpc-store-bar-head b {
+  font-size: 12px !important;
+  white-space: nowrap !important;
+}
+#equipmentDashContent .eq-store-summary .gpc-store-bar-track {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  height: 11px !important;
+  min-width: 0 !important;
+  border-radius: 99px !important;
+  background: #e7eff6 !important;
+  overflow: hidden !important;
+}
+#equipmentDashContent .eq-store-summary .gpc-store-bar-track > i {
+  display: block !important;
+  height: 100% !important;
+  border-radius: inherit !important;
+}
+#equipmentDashContent .eq-store-summary .gpc-store-bar-foot {
+  grid-column: 3 !important;
+  grid-row: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 3px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+#equipmentDashContent .eq-store-summary .gpc-store-bar-foot > span:first-child {
+  font-size: 9px !important;
+  line-height: 1.15 !important;
+  font-weight: 800 !important;
+  white-space: nowrap !important;
+}
+#equipmentDashContent .eq-store-summary .gpc-store-bar-foot > span:last-child {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 3px 6px !important;
+}
+#equipmentDashContent .eq-store-summary .gpc-store-bar-foot em {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 3px !important;
+  font-size: 8px !important;
+  line-height: 1.1 !important;
+  font-style: normal !important;
+  white-space: nowrap !important;
+}
+#equipmentDashContent .eq-store-summary .gpc-store-bar-foot em i {
+  width: 5px !important;
+  height: 5px !important;
+  border-radius: 50% !important;
+}
+@media (max-width: 1100px) and (min-width: 901px) {
+  #equipmentDashContent .eq-store-summary .gpc-store-bar-row {
+    grid-template-columns: minmax(120px, 170px) minmax(80px, 1fr) !important;
+  }
+  #equipmentDashContent .eq-store-summary .gpc-store-bar-foot {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: wrap !important;
+    padding-top: 4px !important;
+  }
+}
+@media (max-width: 900px) {
+  #dashboard .dashboard-grid {
+    grid-template-columns: 1fr !important;
+  }
+  #dashboard .opening-kpis-in-card,
+  #equipmentDashContent .eq-overview {
+    grid-template-columns: repeat(2, minmax(0,1fr)) !important;
+  }
+  #dashboard .opening-kpis-in-card > .opening-kpi,
+  #equipmentDashContent .eq-overview > .eq-kpi {
+    height: 120px !important;
+    min-height: 120px !important;
+    max-height: 120px !important;
+  }
+  #equipmentDashContent .eq-main {
+    grid-template-columns: 1fr !important;
+  }
+  #dashboard .opening-overall-card,
+  #dashboard .dashboard-grid > .card:has(.gpc-donut-layout),
+  #equipmentDashContent .eq-overall-card,
+  #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) {
+    height: auto !important;
+    min-height: 300px !important;
+    max-height: none !important;
+  }
+  #equipmentDashContent .eq-store-summary .gpc-store-bar-row {
+    grid-template-columns: minmax(130px, 190px) minmax(80px,1fr) !important;
+  }
+  #equipmentDashContent .eq-store-summary .gpc-store-bar-foot {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    justify-content: space-between !important;
+  }
+}
+@media (max-width: 620px) {
+  #dashboard .opening-kpis-in-card,
+  #equipmentDashContent .eq-overview {
+    grid-template-columns: repeat(2, minmax(0,1fr)) !important;
+  }
+  #dashboard .opening-kpis-in-card > .opening-kpi,
+  #equipmentDashContent .eq-overview > .eq-kpi {
+    height: 100px !important;
+    min-height: 100px !important;
+    max-height: 100px !important;
+    padding: 9px !important;
+  }
+  #dashboard .opening-kpis-in-card .kpi-copy strong,
+  #equipmentDashContent .eq-overview .eq-kpi strong {
+    font-size: 25px !important;
+  }
+  #dashboard .opening-kpis-in-card > .opening-kpi:nth-child(4) .kpi-copy strong,
+  #equipmentDashContent .eq-overview > .eq-kpi:nth-child(4) strong {
+    font-size: 21px !important;
+  }
+}
+
+
+/* Higher-specificity overrides for the dynamically injected Equipment dashboard styles */
+@media (min-width: 901px) {
+  html body #equipmentDashContent .eq-main {
+    grid-template-columns: minmax(0,55fr) minmax(0,45fr) !important;
+    gap: 12px !important;
+    align-items: stretch !important;
+  }
+  html body #equipmentDashContent .eq-main > .eq-overall-card,
+  html body #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) {
+    height: 300px !important;
+    min-height: 300px !important;
+    max-height: 300px !important;
+    overflow: hidden !important;
+  }
+}
+html body #equipmentDashContent .eq-overview {
+  grid-template-columns: repeat(4,minmax(0,1fr)) !important;
+  gap: 10px !important;
+  margin: 12px 0 0 !important;
+  width: 100% !important;
+}
+html body #equipmentDashContent .eq-overview > .eq-kpi {
+  width: 100% !important;
+  height: 120px !important;
+  min-height: 120px !important;
+  max-height: 120px !important;
+  padding: 12px !important;
+  gap: 8px !important;
+  overflow: hidden !important;
+  border: 1px solid #b9dfdc !important;
+  border-radius: 15px !important;
+  background: linear-gradient(145deg,#fff 0%,#e8fbf8 72%,#b8f2eb 100%) !important;
+}
+html body #equipmentDashContent .eq-overview .eq-icon {
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 44px !important;
+  flex: 0 0 44px !important;
+  font-size: 25px !important;
+}
+html body #equipmentDashContent .eq-overview .eq-kpi small {
+  font-size: 12px !important;
+  line-height: 1.18 !important;
+  white-space: normal !important;
+  overflow-wrap: normal !important;
+}
+html body #equipmentDashContent .eq-overview .eq-kpi strong {
+  font-size: 33px !important;
+  line-height: 1.05 !important;
+  white-space: nowrap !important;
+}
+html body #equipmentDashContent .eq-overview > .eq-kpi:nth-child(4) strong {
+  font-size: 26px !important;
+}
+html body #equipmentDashContent .eq-main > .eq-overall-card,
+html body #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) {
+  padding: 16px 18px !important;
+  box-sizing: border-box !important;
+}
+html body #equipmentDashContent .eq-main > .eq-overall-card h3,
+html body #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) h3 {
+  font-size: 24px !important;
+  line-height: 1.2 !important;
+}
+html body #equipmentDashContent .eq-main > .eq-overall-card .eq-caption,
+html body #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) .eq-caption {
+  font-size: 14px !important;
+  line-height: 1.25 !important;
+}
+html body #equipmentDashContent .eq-store-summary .gpc-store-bar-grid {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+  width: 100% !important;
+}
+@media (max-width: 900px) {
+  html body #equipmentDashContent .eq-main {
+    grid-template-columns: 1fr !important;
+  }
+  html body #equipmentDashContent .eq-main > .eq-overall-card,
+  html body #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) {
+    height: auto !important;
+    min-height: 300px !important;
+    max-height: none !important;
+  }
+  html body #equipmentDashContent .eq-overview {
+    grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+  }
+}
+
+
+/* === FINAL VISUAL REFINEMENT: compact dashboard + aligned primary navigation === */
+@media (min-width: 901px) {
+  /* Main dashboard panels: compact composition matching the approved reference */
+  #dashboard .dashboard-grid {
+    grid-template-columns: minmax(0, 58fr) minmax(0, 42fr) !important;
+    gap: 10px !important;
+    align-items: stretch !important;
+  }
+  #dashboard .opening-overall-card,
+  #dashboard .dashboard-grid > .card:has(.gpc-donut-layout),
+  #equipmentDashContent .eq-main > .eq-overall-card,
+  #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) {
+    height: 320px !important;
+    min-height: 320px !important;
+    max-height: 320px !important;
+    box-sizing: border-box !important;
+  }
+  #equipmentDashContent .eq-main {
+    display: grid !important;
+    grid-template-columns: minmax(0,58fr) minmax(0,42fr) !important;
+    gap: 10px !important;
+    align-items: stretch !important;
+  }
+}
+
+/* Left summary panel: larger KPI cards use available height instead of leaving a large blank band */
+#dashboard .opening-overall-card,
+#equipmentDashContent .eq-overall-card {
+  padding: 15px 16px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  box-sizing: border-box !important;
+}
+#dashboard .opening-overall-card > h3,
+#equipmentDashContent .eq-overall-card > h3 {
+  font-size: 25px !important;
+  line-height: 1.12 !important;
+  margin: 0 0 3px !important;
+  letter-spacing: -.25px !important;
+}
+#dashboard .opening-overall-card > .muted,
+#equipmentDashContent .eq-overall-card > .eq-caption {
+  font-size: 14px !important;
+  line-height: 1.18 !important;
+  margin: 0 0 10px !important;
+}
+#dashboard .opening-kpis-in-card,
+#equipmentDashContent .eq-overview {
+  display: grid !important;
+  grid-template-columns: repeat(4,minmax(0,1fr)) !important;
+  gap: 9px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+}
+#dashboard .opening-kpis-in-card > .opening-kpi,
+#equipmentDashContent .eq-overview > .eq-kpi {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 9px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  height: 174px !important;
+  min-height: 174px !important;
+  max-height: 174px !important;
+  padding: 12px !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  border: 1px solid #9de8dd !important;
+  border-radius: 17px !important;
+  background: linear-gradient(145deg,#ffffff 0%,#e9fbf7 68%,#c7f5eb 100%) !important;
+  box-shadow: 0 3px 9px rgba(14,91,105,.09) !important;
+  overflow: hidden !important;
+  position: relative !important;
+}
+#dashboard .opening-kpis-in-card > .opening-kpi::after,
+#equipmentDashContent .eq-overview > .eq-kpi::after {
+  content: "" !important;
+  position: absolute !important;
+  right: -12px !important;
+  bottom: -28px !important;
+  width: 112px !important;
+  height: 76px !important;
+  border-radius: 75% 0 0 0 !important;
+  background: linear-gradient(135deg,rgba(13,190,170,.08),rgba(28,221,183,.34)) !important;
+  pointer-events: none !important;
+}
+#dashboard .opening-kpis-in-card .kpi-icon,
+#equipmentDashContent .eq-overview .eq-icon {
+  display: grid !important;
+  place-items: center !important;
+  width: 52px !important;
+  height: 52px !important;
+  min-width: 52px !important;
+  flex: 0 0 52px !important;
+  font-size: 29px !important;
+  border-radius: 13px !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+#dashboard .opening-kpis-in-card .kpi-copy,
+#equipmentDashContent .eq-overview .eq-kpi > div {
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+#dashboard .opening-kpis-in-card .kpi-copy small,
+#equipmentDashContent .eq-overview .eq-kpi small {
+  display: block !important;
+  font-size: 13px !important;
+  line-height: 1.18 !important;
+  font-weight: 850 !important;
+  color: #12395f !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+}
+#dashboard .opening-kpis-in-card .kpi-copy strong,
+#equipmentDashContent .eq-overview .eq-kpi strong {
+  display: block !important;
+  margin-top: 4px !important;
+  font-size: 37px !important;
+  line-height: 1.02 !important;
+  font-weight: 900 !important;
+  color: #12395f !important;
+  white-space: nowrap !important;
+  letter-spacing: -1.2px !important;
+}
+#dashboard .opening-kpis-in-card > .opening-kpi:nth-child(4) .kpi-copy strong,
+#equipmentDashContent .eq-overview > .eq-kpi:nth-child(4) strong {
+  font-size: 29px !important;
+  letter-spacing: -1.3px !important;
+}
+
+/* Right donut panel: same visual center, size and legend spacing on both dashboards */
+#dashboard .dashboard-grid > .card:has(.gpc-donut-layout),
+#equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) {
+  padding: 15px 16px !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+#dashboard .dashboard-grid > .card:has(.gpc-donut-layout) > h3,
+#equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) > h3 {
+  font-size: 25px !important;
+  line-height: 1.12 !important;
+  margin: 0 0 3px !important;
+}
+#dashboard .dashboard-grid > .card:has(.gpc-donut-layout) > .muted,
+#equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) > .eq-caption {
+  font-size: 14px !important;
+  line-height: 1.18 !important;
+  margin: 0 0 5px !important;
+}
+#dashboard .gpc-donut-layout,
+#equipmentDashContent .gpc-donut-layout {
+  display: grid !important;
+  grid-template-columns: minmax(0,1fr) minmax(0,1.12fr) !important;
+  align-items: center !important;
+  justify-items: stretch !important;
+  gap: 12px !important;
+  flex: 1 1 auto !important;
+  height: 250px !important;
+  min-height: 250px !important;
+  max-height: 250px !important;
+  margin: 0 !important;
+}
+#dashboard .gpc-donut,
+#equipmentDashContent .gpc-donut {
+  width: 238px !important;
+  height: 238px !important;
+  max-width: 100% !important;
+  justify-self: center !important;
+  align-self: center !important;
+}
+#dashboard .gpc-donut-legend,
+#equipmentDashContent .gpc-donut-legend {
+  min-width: 0 !important;
+  gap: 11px !important;
+  align-self: center !important;
+}
+#dashboard .gpc-donut-legend-row,
+#equipmentDashContent .gpc-donut-legend-row {
+  display: grid !important;
+  grid-template-columns: 11px minmax(0,1fr) auto !important;
+  align-items: center !important;
+  column-gap: 8px !important;
+  min-width: 0 !important;
+  font-size: 11px !important;
+  line-height: 1.2 !important;
+}
+#dashboard .gpc-donut-legend-row > span,
+#equipmentDashContent .gpc-donut-legend-row > span {
+  overflow-wrap: anywhere !important;
+}
+#dashboard .gpc-donut-legend-row > strong,
+#equipmentDashContent .gpc-donut-legend-row > strong {
+  font-size: 15px !important;
+}
+#dashboard .gpc-donut-legend-row > small,
+#equipmentDashContent .gpc-donut-legend-row > small {
+  grid-column: 2 / 4 !important;
+  font-size: 10px !important;
+  margin-top: 1px !important;
+}
+
+/* The store chart stays below the two summary panels and uses the full available width */
+#dashboard .opening-store-card {
+  margin-top: 10px !important;
+  padding: 15px 18px !important;
+}
+#dashboard .opening-store-card > h3 {
+  font-size: 25px !important;
+  line-height: 1.15 !important;
+  margin-bottom: 8px !important;
+}
+#equipmentDashContent .eq-store-summary {
+  margin-top: 10px !important;
+}
+
+/* Four primary navigation controls: consistent compact sizing, alignment and restrained motion */
+@media (min-width: 761px) {
+  .top {
+    align-items: center !important;
+    gap: 14px !important;
+  }
+  .top .mainnav {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 9px !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+    margin-left: auto !important;
+  }
+  .top .mainnav button,
+  .top-right #loginButton {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+    width: 112px !important;
+    min-width: 112px !important;
+    max-width: 112px !important;
+    height: 42px !important;
+    min-height: 42px !important;
+    max-height: 42px !important;
+    padding: 0 10px !important;
+    gap: 7px !important;
+    border-radius: 11px !important;
+    font-size: 11px !important;
+    line-height: 1.05 !important;
+    font-weight: 800 !important;
+    letter-spacing: .12px !important;
+    white-space: nowrap !important;
+    box-shadow: 0 2px 6px rgba(13,48,75,.10) !important;
+    transition: transform .22s ease, box-shadow .22s ease, background .22s ease, border-color .22s ease, color .22s ease !important;
+  }
+  .top .mainnav button .nav-icon {
+    width: 20px !important;
+    height: 20px !important;
+    min-width: 20px !important;
+    flex: 0 0 20px !important;
+    display: inline-grid !important;
+    place-items: center !important;
+    margin: 0 !important;
+    transition: transform .22s ease !important;
+  }
+  .top .mainnav button:hover,
+  .top-right #loginButton:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 5px 12px rgba(10,49,76,.16) !important;
+  }
+  .top .mainnav button:hover .nav-icon {
+    transform: scale(1.08) !important;
+  }
+  .top .mainnav button:active,
+  .top-right #loginButton:active {
+    transform: translateY(0) scale(.985) !important;
+    box-shadow: 0 1px 3px rgba(10,49,76,.12) !important;
+  }
+  .top .mainnav button.active {
+    background: linear-gradient(135deg,#dff7fb 0%,#cceef8 100%) !important;
+    color: #12395f !important;
+    border-color: #75cfe3 !important;
+    box-shadow: inset 0 -2px 0 rgba(0,145,175,.24), 0 2px 7px rgba(10,90,120,.10) !important;
+  }
+  .top .mainnav button:not(.active) {
+    background: linear-gradient(180deg,#ffffff 0%,#f4f8fb 100%) !important;
+    border: 1px solid rgba(214,229,240,.98) !important;
+    color: #12395f !important;
+  }
+  .top-right {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+    gap: 8px !important;
+    margin-left: 0 !important;
+  }
+  .top-right #loginButton {
+    background: linear-gradient(180deg,#ffffff 0%,#f2f7fa 100%) !important;
+    color: #17664f !important;
+    border: 1px solid #d5e5ec !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .top .mainnav button,
+  .top .mainnav button .nav-icon,
+  .top-right #loginButton {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* Responsive dashboard fallback: keep the same design language without forcing desktop widths */
+@media (max-width: 900px) {
+  #dashboard .dashboard-grid,
+  #equipmentDashContent .eq-main {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+  #dashboard .opening-overall-card,
+  #dashboard .dashboard-grid > .card:has(.gpc-donut-layout),
+  #equipmentDashContent .eq-main > .eq-overall-card,
+  #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+  }
+  #dashboard .opening-kpis-in-card,
+  #equipmentDashContent .eq-overview {
+    grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+  }
+  #dashboard .opening-kpis-in-card > .opening-kpi,
+  #equipmentDashContent .eq-overview > .eq-kpi {
+    height: 130px !important;
+    min-height: 130px !important;
+    max-height: 130px !important;
+  }
+  #dashboard .gpc-donut-layout,
+  #equipmentDashContent .gpc-donut-layout {
+    height: auto !important;
+    min-height: 220px !important;
+    max-height: none !important;
+  }
+}
+
+
+/* === SIZE CORRECTION FROM USER'S LOCAL TEST SCREENSHOTS === */
+/* Reduce the two main dashboard panels and KPI cards; preserve all data and behavior. */
+#dashboard .dashboard-grid,
+#equipmentDashContent .eq-main {
+  gap: 10px !important;
+  margin-bottom: 10px !important;
+  align-items: stretch !important;
+}
+#dashboard .dashboard-grid > .card,
+#equipmentDashContent .eq-main > .eq-card {
+  height: 280px !important;
+  min-height: 280px !important;
+  max-height: 280px !important;
+  padding: 12px !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+/* KPI cards: compact dimensions and tighter content layout */
+#dashboard .opening-kpi,
+#equipmentDashContent .eq-kpi {
+  height: 112px !important;
+  min-height: 112px !important;
+  max-height: 112px !important;
+  padding: 10px !important;
+  gap: 8px !important;
+  border-radius: 14px !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+#dashboard .opening-kpis,
+#equipmentDashContent .eq-overview {
+  gap: 8px !important;
+  margin: 0 0 8px !important;
+  grid-template-columns: repeat(4,minmax(0,1fr)) !important;
+}
+#dashboard .opening-kpi .kpi-icon,
+#equipmentDashContent .eq-icon {
+  width: 38px !important;
+  height: 38px !important;
+  min-width: 38px !important;
+  flex: 0 0 38px !important;
+  font-size: 20px !important;
+}
+#dashboard .opening-kpi .kpi-copy small,
+#equipmentDashContent .eq-kpi small {
+  font-size: 9px !important;
+  line-height: 1.15 !important;
+  overflow-wrap: anywhere !important;
+}
+#dashboard .opening-kpi .kpi-copy strong,
+#equipmentDashContent .eq-kpi strong {
+  font-size: 23px !important;
+  line-height: 1.05 !important;
+  letter-spacing: -.5px !important;
+  white-space: nowrap !important;
+}
+#dashboard .opening-kpi:nth-child(4) .kpi-copy strong,
+#equipmentDashContent .eq-kpi:nth-child(4) strong {
+  font-size: 21px !important;
+  letter-spacing: -.8px !important;
+}
+/* Keep donut chart and its legend fully inside the compact right panel */
+#dashboard .gpc-donut-layout,
+#equipmentDashContent .gpc-donut-layout {
+  height: 205px !important;
+  min-height: 205px !important;
+  max-height: 205px !important;
+  gap: 8px !important;
+  margin: 0 !important;
+}
+#dashboard .gpc-donut,
+#equipmentDashContent .gpc-donut {
+  width: 190px !important;
+  height: 190px !important;
+  max-width: 100% !important;
+}
+#dashboard .gpc-donut-legend,
+#equipmentDashContent .gpc-donut-legend {
+  gap: 8px !important;
+}
+#dashboard .gpc-donut-legend-row,
+#equipmentDashContent .gpc-donut-legend-row {
+  font-size: 10px !important;
+  line-height: 1.15 !important;
+}
+#dashboard .gpc-donut-legend-row > strong,
+#equipmentDashContent .gpc-donut-legend-row > strong {
+  font-size: 13px !important;
+}
+/* Reduce oversized section headings slightly so they fit the compact cards */
+#dashboard .dashboard-grid h3,
+#equipmentDashContent .eq-card h3 {
+  font-size: 19px !important;
+  line-height: 1.12 !important;
+  margin-bottom: 5px !important;
+}
+#dashboard .dashboard-grid p.muted,
+#equipmentDashContent .eq-caption {
+  font-size: 10px !important;
+  line-height: 1.15 !important;
+  margin-bottom: 6px !important;
+}
+/* Keep the lower per-store chart visually separated, not crowded */
+#dashboard .opening-store-card,
+#equipmentDashContent .eq-store-summary {
+  margin-top: 10px !important;
+}
+@media (max-width: 900px) {
+  #dashboard .dashboard-grid > .card,
+  #equipmentDashContent .eq-main > .eq-card {
+    height: auto !important;
+    min-height: 230px !important;
+    max-height: none !important;
+  }
+  #dashboard .opening-kpi,
+  #equipmentDashContent .eq-kpi {
+    height: 100px !important;
+    min-height: 100px !important;
+    max-height: 100px !important;
+  }
+}
+
+
+/* CONCEPT 2 — Smart green corporate dashboard: compact paired summary panels + full-width store bars */
+.top {background:linear-gradient(105deg,#004c45 0%,#00685c 56%,#073f42 100%)!important;border-bottom:3px solid #16b89a!important}
+.top .brand,.top .brand * {color:#fff!important}
+.top .mainnav button.active {background:linear-gradient(135deg,#c9f7e9,#69e5c4)!important;border-color:#39cba9!important;color:#063f3b!important}
+#dashboard .dashboard-grid {display:grid!important;grid-template-columns:minmax(0,1.28fr) minmax(0,1fr)!important;gap:12px!important;align-items:stretch!important}
+#dashboard .opening-overall-card,
+#dashboard .dashboard-grid>section.card:not(.opening-overall-card) {height:300px!important;min-height:300px!important;max-height:300px!important;padding:14px!important;box-sizing:border-box!important;overflow:hidden!important;border-radius:18px!important}
+#dashboard .opening-overall-card {display:flex!important;flex-direction:column!important;background:linear-gradient(145deg,#fff 0%,#f0fcf8 100%)!important;border-color:#b8e9dc!important}
+#dashboard .opening-overall-card>h3,
+#dashboard .dashboard-grid>section.card:not(.opening-overall-card)>h3 {font-size:22px!important;line-height:1.12!important;margin:0 0 4px!important;color:#103b59!important}
+#dashboard .opening-overall-card>p,
+#dashboard .dashboard-grid>section.card:not(.opening-overall-card)>.muted {font-size:12px!important;line-height:1.15!important;margin:0 0 9px!important}
+#dashboard .opening-kpis-in-card {display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important;margin:0!important;flex:1 1 auto!important;align-items:stretch!important}
+#dashboard .opening-kpis-in-card>.opening-kpi {height:150px!important;min-height:150px!important;max-height:150px!important;padding:9px!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;gap:7px!important;border:1px solid #8ce4d0!important;border-radius:14px!important;background:linear-gradient(145deg,#fff 0%,#e9fbf6 72%,#b8f2e3 100%)!important;box-shadow:0 3px 9px rgba(0,100,80,.08)!important;overflow:hidden!important}
+#dashboard .opening-kpis-in-card .kpi-icon {width:38px!important;height:38px!important;min-width:38px!important;flex:0 0 38px!important;font-size:22px!important;border-radius:11px!important}
+#dashboard .opening-kpis-in-card .kpi-copy small {font-size:10px!important;line-height:1.12!important;font-weight:850!important;color:#103b59!important}
+#dashboard .opening-kpis-in-card .kpi-copy strong {font-size:26px!important;line-height:1.05!important;letter-spacing:-.6px!important;color:#103b59!important}
+#dashboard .opening-kpis-in-card>.opening-kpi:nth-child(4) .kpi-copy strong {font-size:22px!important}
+#dashboard .dashboard-grid>section.card:not(.opening-overall-card) {background:linear-gradient(145deg,#fff 0%,#f3fbff 100%)!important;border-color:#d2e6f2!important}
+#dashboard .gpc-donut-layout {height:235px!important;min-height:235px!important;max-height:235px!important;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)!important;gap:9px!important}
+#dashboard .gpc-donut {width:205px!important;height:205px!important;max-width:100%!important}
+#dashboard .gpc-donut-legend {gap:9px!important}
+#dashboard .opening-store-card {margin-top:12px!important;padding:15px 18px!important;border-radius:18px!important;border-color:#d3e8f0!important}
+#dashboard .opening-store-card>h3 {font-size:22px!important;color:#103b59!important}
+#dashboard .opening-progress-legend {border-radius:12px!important;background:#f0f8f7!important}
+#dashboard .gpc-store-bar-grid {display:grid!important;grid-template-columns:1fr!important;gap:8px!important}
+#dashboard .gpc-store-bar-row {padding:5px 0!important}
+#dashboard .gpc-store-bar-track {height:13px!important;border-radius:99px!important;background:#e9f1f4!important}
+#dashboard .gpc-store-bar-track i {border-radius:99px!important}
+#equipmentDashContent .eq-main {display:grid!important;grid-template-columns:minmax(0,1.28fr) minmax(0,1fr)!important;gap:12px!important;align-items:stretch!important}
+#equipmentDashContent .eq-overall-card,
+#equipmentDashContent .eq-card:not(.eq-overall-card) {height:300px!important;min-height:300px!important;max-height:300px!important;padding:14px!important;box-sizing:border-box!important;overflow:hidden!important;border-radius:18px!important}
+#equipmentDashContent .eq-overall-card {display:flex!important;flex-direction:column!important;background:linear-gradient(145deg,#fff 0%,#f0fcf8 100%)!important;border-color:#b8e9dc!important}
+#equipmentDashContent .eq-overall-card h3,
+#equipmentDashContent .eq-card:not(.eq-overall-card) h3 {font-size:22px!important;line-height:1.12!important;margin:0 0 4px!important;color:#103b59!important}
+#equipmentDashContent .eq-caption {font-size:12px!important;line-height:1.15!important;margin:0 0 9px!important}
+#equipmentDashContent .eq-overview {grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important;margin:0!important;flex:1 1 auto!important}
+#equipmentDashContent .eq-overview>.eq-kpi {height:150px!important;min-height:150px!important;max-height:150px!important;padding:9px!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;gap:7px!important;border:1px solid #8ce4d0!important;border-radius:14px!important;background:linear-gradient(145deg,#fff 0%,#e9fbf6 72%,#b8f2e3 100%)!important;box-shadow:0 3px 9px rgba(0,100,80,.08)!important;overflow:hidden!important}
+#equipmentDashContent .eq-icon {width:38px!important;height:38px!important;min-width:38px!important;flex:0 0 38px!important;font-size:22px!important;border-radius:11px!important}
+#equipmentDashContent .eq-kpi small {font-size:10px!important;line-height:1.12!important;font-weight:850!important;color:#103b59!important}
+#equipmentDashContent .eq-kpi strong {font-size:26px!important;line-height:1.05!important;color:#103b59!important}
+#equipmentDashContent .eq-overview>.eq-kpi:nth-child(4) strong {font-size:22px!important}
+#equipmentDashContent .eq-card:not(.eq-overall-card) {background:linear-gradient(145deg,#fff 0%,#f3fbff 100%)!important;border-color:#d2e6f2!important}
+#equipmentDashContent .eq-card:not(.eq-overall-card) .gpc-donut-layout {height:235px!important;min-height:235px!important;max-height:235px!important;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)!important;gap:9px!important}
+#equipmentDashContent .eq-card:not(.eq-overall-card) .gpc-donut {width:205px!important;height:205px!important;max-width:100%!important}
+#equipmentDashContent .eq-store-summary {margin-top:12px!important;padding:15px 18px!important;border-radius:18px!important}
+#equipmentDashContent .eq-store-summary h3 {font-size:22px!important;color:#103b59!important}
+#equipmentDashContent .eq-store-list {grid-template-columns:1fr!important}
+@media(max-width:900px){#dashboard .dashboard-grid,#equipmentDashContent .eq-main{grid-template-columns:1fr!important}#dashboard .opening-overall-card,#dashboard .dashboard-grid>section.card:not(.opening-overall-card),#equipmentDashContent .eq-overall-card,#equipmentDashContent .eq-card:not(.eq-overall-card){height:auto!important;min-height:260px!important;max-height:none!important}#dashboard .opening-kpis-in-card,#equipmentDashContent .eq-overview{grid-template-columns:repeat(2,minmax(0,1fr))!important}#dashboard .opening-kpis-in-card>.opening-kpi,#equipmentDashContent .eq-overview>.eq-kpi{height:115px!important;min-height:115px!important;max-height:115px!important}}
+
+
+/* FINAL VISUAL ALIGNMENT — OPENING & EQUIPMENT DASHBOARDS
+   Presentation-only CSS overrides; no data, calculation, navigation or Supabase logic changed. */
+:root{
+  --gpc-mint-900:#075e57;
+  --gpc-mint-700:#0b8f82;
+  --gpc-mint-500:#20bfa7;
+  --gpc-mint-200:#b9f1e5;
+  --gpc-mint-100:#eafaf6;
+  --gpc-mint-line:#b9e9df;
+}
+#dashboard .dashboard-grid,
+#equipmentDashContent .eq-main{
+  display:grid!important;
+  grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;
+  gap:12px!important;
+  align-items:stretch!important;
+}
+#dashboard .dashboard-grid>.card,
+#equipmentDashContent .eq-main>.eq-card{
+  height:300px!important;
+  min-height:300px!important;
+  max-height:300px!important;
+  padding:14px!important;
+  box-sizing:border-box!important;
+  overflow:hidden!important;
+  border:1px solid var(--gpc-mint-line)!important;
+  border-radius:17px!important;
+  background:linear-gradient(150deg,#fff 0%,#f7fffc 100%)!important;
+  box-shadow:0 4px 14px rgba(7,94,87,.08)!important;
+}
+#dashboard .opening-overall-card,
+#equipmentDashContent .eq-overall-card{
+  display:flex!important;
+  flex-direction:column!important;
+  min-width:0!important;
+}
+#dashboard .opening-overall-card>h3,
+#dashboard .dashboard-grid>section.card:not(.opening-overall-card)>h3,
+#equipmentDashContent .eq-card>h3{
+  color:var(--gpc-mint-900)!important;
+  font-size:19px!important;
+  line-height:1.15!important;
+  margin:0 0 7px!important;
+  padding-bottom:7px!important;
+  border-bottom:1px solid #dcefe9!important;
+}
+#dashboard .opening-overall-card>p,
+#dashboard .dashboard-grid>section.card:not(.opening-overall-card)>.muted,
+#equipmentDashContent .eq-caption{
+  color:#47736e!important;
+  font-size:10px!important;
+  line-height:1.2!important;
+  margin:0 0 9px!important;
+}
+#dashboard .opening-kpis-in-card,
+#equipmentDashContent .eq-overview{
+  display:grid!important;
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:8px!important;
+  margin:0!important;
+  min-width:0!important;
+  flex:1 1 auto!important;
+  align-items:stretch!important;
+}
+#dashboard .opening-kpis-in-card>.opening-kpi,
+#equipmentDashContent .eq-overview>.eq-kpi{
+  width:auto!important;
+  height:112px!important;
+  min-height:112px!important;
+  max-height:112px!important;
+  min-width:0!important;
+  box-sizing:border-box!important;
+  padding:10px!important;
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  gap:8px!important;
+  border:1px solid #b7e9df!important;
+  border-radius:13px!important;
+  background:linear-gradient(145deg,#fbfffe 0%,#eafaf6 72%,#c8f5e9 100%)!important;
+  box-shadow:0 2px 8px rgba(7,94,87,.07)!important;
+  overflow:hidden!important;
+}
+#dashboard .opening-kpi .kpi-icon,
+#equipmentDashContent .eq-overview .eq-icon{
+  width:34px!important;height:34px!important;min-width:34px!important;
+  flex:0 0 34px!important;border-radius:10px!important;
+  background:#dff7f1!important;color:var(--gpc-mint-900)!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  font-size:19px!important;
+}
+#dashboard .opening-kpi .kpi-copy,
+#equipmentDashContent .eq-overview .eq-kpi>div{min-width:0!important}
+#dashboard .opening-kpi .kpi-copy small,
+#equipmentDashContent .eq-overview .eq-kpi small{
+  display:block!important;font-size:9px!important;line-height:1.18!important;
+  font-weight:800!important;color:#28665f!important;overflow-wrap:anywhere!important;
+}
+#dashboard .opening-kpi .kpi-copy strong,
+#equipmentDashContent .eq-overview .eq-kpi strong{
+  display:block!important;font-size:22px!important;line-height:1.08!important;
+  font-weight:900!important;letter-spacing:-.35px!important;color:#073f3a!important;
+  white-space:nowrap!important;
+}
+#dashboard .opening-kpis-in-card>.opening-kpi:nth-child(4) .kpi-copy strong,
+#equipmentDashContent .eq-overview>.eq-kpi:nth-child(4) strong{font-size:20px!important}
+#dashboard .gpc-donut-layout,
+#equipmentDashContent .eq-card:not(.eq-overall-card) .gpc-donut-layout{
+  height:235px!important;min-height:235px!important;max-height:235px!important;
+  display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)!important;
+  align-items:center!important;gap:10px!important;
+}
+#dashboard .gpc-donut,
+#equipmentDashContent .eq-card:not(.eq-overall-card) .gpc-donut{
+  width:190px!important;height:190px!important;max-width:100%!important;
+  margin:auto!important;
+}
+#dashboard .gpc-donut-legend,
+#equipmentDashContent .eq-card:not(.eq-overall-card) .gpc-donut-legend{
+  min-width:0!important;gap:9px!important;
+}
+#dashboard .opening-store-card,
+#equipmentDashContent .eq-store-summary{
+  margin-top:12px!important;border:1px solid var(--gpc-mint-line)!important;
+  border-radius:17px!important;background:#fff!important;
+  box-shadow:0 3px 12px rgba(7,94,87,.06)!important;
+}
+#dashboard .opening-progress-legend,
+#equipmentDashContent .eq-progress-legend{
+  background:#effaf7!important;border:1px solid #d6f0e9!important;
+  border-radius:10px!important;
+}
+#dashboard .gpc-store-bar-grid .bar .fill,
+#equipmentDashContent .gpc-store-bar-grid .bar .fill{
+  background:linear-gradient(90deg,#13b99d,#078b79)!important;
+}
+#dashboard .opening-store-card h3,
+#equipmentDashContent .eq-store-summary h3{color:var(--gpc-mint-900)!important}
+@media(max-width:900px){
+  #dashboard .dashboard-grid,#equipmentDashContent .eq-main{grid-template-columns:1fr!important}
+  #dashboard .dashboard-grid>.card,#equipmentDashContent .eq-main>.eq-card{
+    height:auto!important;min-height:260px!important;max-height:none!important;
+  }
+}
+@media(max-width:680px){
+  #dashboard .opening-kpis-in-card,#equipmentDashContent .eq-overview{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+  #dashboard .opening-kpis-in-card>.opening-kpi,
+  #equipmentDashContent .eq-overview>.eq-kpi{height:96px!important;min-height:96px!important;max-height:96px!important}
+  #dashboard .gpc-donut-layout,
+  #equipmentDashContent .eq-card:not(.eq-overall-card) .gpc-donut-layout{
+    height:auto!important;min-height:0!important;max-height:none!important;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+  }
+  #dashboard .gpc-donut,
+  #equipmentDashContent .eq-card:not(.eq-overall-card) .gpc-donut{
+    width:min(180px,100%)!important;height:auto!important;aspect-ratio:1!important;
+  }
+}
+
+/* VERIFIED DASHBOARD LAYOUT OVERRIDE — 260px desktop panels, both dashboards.
+   CSS-only; deliberately placed last to override older 300/320px declarations. */
+@media (min-width: 901px) {
+  #dashboard .dashboard-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) !important;
+    gap: 12px !important;
+    align-items: stretch !important;
+  }
+  #dashboard .dashboard-grid > section.card.opening-overall-card,
+  #dashboard .dashboard-grid > section.card:not(.opening-overall-card),
+  #equipmentDashContent .eq-main > .eq-overall-card,
+  #equipmentDashContent .eq-main > .eq-card:not(.eq-overall-card) {
+    height: 260px !important;
+    min-height: 260px !important;
+    max-height: 260px !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    padding: 12px !important;
+    overflow: hidden !important;
+    border-radius: 16px !important;
+  }
+  #equipmentDashContent .eq-main {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) !important;
+    gap: 12px !important;
+    align-items: stretch !important;
+  }
+
+  /* Identical heading/caption rhythm in both summary cards. */
+  #dashboard .opening-overall-card > h3,
+  #dashboard .dashboard-grid > section.card:not(.opening-overall-card) > h3,
+  #equipmentDashContent .eq-main > .eq-card > h3 {
+    font-size: 19px !important;
+    line-height: 1.12 !important;
+    margin: 0 0 5px !important;
+    padding-bottom: 6px !important;
+    letter-spacing: -.2px !important;
+    color: #075e57 !important;
+    border-bottom: 1px solid #dcefe9 !important;
+  }
+  #dashboard .opening-overall-card > p,
+  #dashboard .dashboard-grid > section.card:not(.opening-overall-card) > .muted,
+  #equipmentDashContent .eq-caption {
+    font-size: 11px !important;
+    line-height: 1.18 !important;
+    margin: 0 0 8px !important;
+    color: #47736e !important;
+  }
+
+  /* Four KPI tiles: equal dimensions, consistent icon/text scale. */
+  #dashboard .opening-kpis-in-card,
+  #equipmentDashContent .eq-overview {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 7px !important;
+    width: 100% !important;
+    margin: 0 !important;
+    flex: 0 0 auto !important;
+    align-items: stretch !important;
+  }
+  #dashboard .opening-kpis-in-card > .opening-kpi,
+  #equipmentDashContent .eq-overview > .eq-kpi {
+    width: auto !important;
+    height: 88px !important;
+    min-height: 88px !important;
+    max-height: 88px !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    padding: 8px !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 7px !important;
+    border: 1px solid #a9e5d8 !important;
+    border-radius: 12px !important;
+    background: linear-gradient(145deg,#fbfffe 0%,#eafaf6 72%,#c8f5e9 100%) !important;
+    box-shadow: 0 2px 7px rgba(7,94,87,.07) !important;
+    overflow: hidden !important;
+  }
+  #dashboard .opening-kpi .kpi-icon,
+  #equipmentDashContent .eq-overview .eq-icon {
+    width: 32px !important;
+    height: 32px !important;
+    min-width: 32px !important;
+    flex: 0 0 32px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 9px !important;
+    background: #dff7f1 !important;
+    font-size: 18px !important;
+  }
+  #dashboard .opening-kpi .kpi-copy,
+  #equipmentDashContent .eq-overview .eq-kpi > div {
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+  #dashboard .opening-kpi .kpi-copy small,
+  #equipmentDashContent .eq-overview .eq-kpi small {
+    display: block !important;
+    font-size: 9px !important;
+    line-height: 1.16 !important;
+    font-weight: 800 !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    color: #28665f !important;
+  }
+  #dashboard .opening-kpi .kpi-copy strong,
+  #equipmentDashContent .eq-overview .eq-kpi strong {
+    display: block !important;
+    font-size: 21px !important;
+    line-height: 1.05 !important;
+    font-weight: 900 !important;
+    letter-spacing: -.4px !important;
+    white-space: nowrap !important;
+    color: #073f3a !important;
+  }
+  #dashboard .opening-kpis-in-card > .opening-kpi:nth-child(4) .kpi-copy strong,
+  #equipmentDashContent .eq-overview > .eq-kpi:nth-child(4) strong {
+    font-size: 18px !important;
+    letter-spacing: -.55px !important;
+  }
+
+  /* Donut and legend fit within the same 260px card without clipping. */
+  #dashboard .dashboard-grid > section.card:not(.opening-overall-card) .gpc-donut-layout,
+  #equipmentDashContent .eq-main > .eq-card:not(.eq-overall-card) .gpc-donut-layout {
+    height: 184px !important;
+    min-height: 184px !important;
+    max-height: 184px !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) !important;
+    align-items: center !important;
+    gap: 8px !important;
+    min-width: 0 !important;
+  }
+  #dashboard .gpc-donut,
+  #equipmentDashContent .gpc-donut {
+    width: 158px !important;
+    height: 158px !important;
+    max-width: 100% !important;
+    margin: auto !important;
+  }
+  #dashboard .gpc-donut-legend,
+  #equipmentDashContent .gpc-donut-legend {
+    min-width: 0 !important;
+    gap: 7px !important;
+  }
+  #dashboard .gpc-donut-legend-row,
+  #equipmentDashContent .gpc-donut-legend-row {
+    min-width: 0 !important;
+    font-size: 9px !important;
+    line-height: 1.16 !important;
+    column-gap: 6px !important;
+    overflow-wrap: anywhere !important;
+  }
+  #dashboard .gpc-donut-legend-row > strong,
+  #equipmentDashContent .gpc-donut-legend-row > strong {font-size: 12px !important}
+  #dashboard .gpc-donut-legend-row > small,
+  #equipmentDashContent .gpc-donut-legend-row > small {font-size: 8px !important}
+}
+
+@media (max-width: 900px) {
+  #dashboard .dashboard-grid,
+  #equipmentDashContent .eq-main {grid-template-columns: 1fr !important}
+  #dashboard .dashboard-grid > section.card,
+  #equipmentDashContent .eq-main > .eq-card {
+    height: auto !important;
+    min-height: 260px !important;
+    max-height: none !important;
+  }
+  #dashboard .opening-kpis-in-card,
+  #equipmentDashContent .eq-overview {grid-template-columns: repeat(2,minmax(0,1fr)) !important}
+}
+
+/* Cascade correction: match the high-specificity legacy :has() rules exactly. */
+@media (min-width: 901px) {
+  html body #dashboard .dashboard-grid > section.card.opening-overall-card,
+  html body #dashboard .dashboard-grid > section.card:has(.gpc-donut-layout),
+  html body #equipmentDashContent .eq-main > .eq-overall-card,
+  html body #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) {
+    height: 260px !important;
+    min-height: 260px !important;
+    max-height: 260px !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+  }
+  html body #equipmentDashContent .eq-main > .eq-overall-card .eq-overview > .eq-kpi {
+    height: 88px !important;
+    min-height: 88px !important;
+    max-height: 88px !important;
+  }
+  html body #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) .gpc-donut-layout {
+    height: 184px !important;
+    min-height: 184px !important;
+    max-height: 184px !important;
+  }
+}
+
+/* Final fit pass for the 260px panels: equal donut footprint and legible labels. */
+@media (min-width: 901px) {
+  html body #dashboard .dashboard-grid > section.card:has(.gpc-donut-layout) .gpc-donut-layout,
+  html body #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) .gpc-donut-layout {
+    height: 176px !important;
+    min-height: 176px !important;
+    max-height: 176px !important;
+    grid-template-columns: minmax(0, .95fr) minmax(0, 1.15fr) !important;
+    gap: 7px !important;
+  }
+  html body #dashboard .gpc-donut,
+  html body #equipmentDashContent .gpc-donut {
+    width: 146px !important;
+    height: 146px !important;
+    max-width: 100% !important;
+  }
+  html body #dashboard .gpc-donut-legend,
+  html body #equipmentDashContent .gpc-donut-legend {
+    gap: 6px !important;
+  }
+  html body #dashboard .gpc-donut-legend-row,
+  html body #equipmentDashContent .gpc-donut-legend-row {
+    font-size: 9.5px !important;
+    line-height: 1.15 !important;
+    column-gap: 5px !important;
+  }
+  html body #dashboard .gpc-donut-legend-row > small,
+  html body #equipmentDashContent .gpc-donut-legend-row > small {
+    font-size: 8.5px !important;
+  }
+}
+@media (min-width: 901px) {
+  html body #dashboard .opening-kpis-in-card > .opening-kpi,
+  html body #equipmentDashContent .eq-main > .eq-overall-card .eq-overview > .eq-kpi {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 7px !important;
+    height: 88px !important;
+    min-height: 88px !important;
+    max-height: 88px !important;
+    padding: 8px !important;
+    overflow: hidden !important;
+  }
+  html body #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) .gpc-donut {
+    width: 146px !important;
+    height: 146px !important;
+    min-height: 146px !important;
+    max-height: 146px !important;
+  }
+}
+@media (min-width: 901px) {
+  html body #dashboard .dashboard-grid > section.card:has(.gpc-donut-layout) .gpc-donut-layout,
+  html body #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) .gpc-donut-layout {
+    height: 166px !important;
+    min-height: 166px !important;
+    max-height: 166px !important;
+  }
+  html body #dashboard .gpc-donut,
+  html body #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) .gpc-donut {
+    width: 140px !important;
+    height: 140px !important;
+    min-height: 140px !important;
+    max-height: 140px !important;
+  }
+}
+@media (min-width: 901px) {
+  html body #dashboard .dashboard-grid > section.card:has(.gpc-donut-layout) .gpc-donut-layout,
+  html body #equipmentDashContent .eq-main > .eq-card:has(.gpc-donut-layout) .gpc-donut-layout {
+    height: 165px !important;
+    min-height: 165px !important;
+    max-height: 165px !important;
+  }
+}
+
+/* Dashboard Pembukaan: match the approved Dashboard Perlengkapan cards and KPI scale.
+   Scoped to #dashboard only. No markup, calculations, events, or other menus changed. */
+@media (min-width: 901px) {
+  #dashboard .dashboard-grid {
+    display:grid!important;
+    grid-template-columns:minmax(0,1.28fr) minmax(0,1fr)!important;
+    gap:12px!important;
+    align-items:stretch!important;
+    margin:0 0 12px!important;
+  }
+  #dashboard .dashboard-grid > section.card {
+    display:flex!important;
+    flex-direction:column!important;
+    min-width:0!important;
+    width:100%!important;
+    height:260px!important;
+    min-height:260px!important;
+    max-height:260px!important;
+    box-sizing:border-box!important;
+    padding:16px 18px!important;
+    margin:0!important;
+    border:1px solid #b9dfdc!important;
+    border-radius:16px!important;
+    background:linear-gradient(145deg,#ffffff 0%,#f4fcf9 100%)!important;
+    box-shadow:0 3px 12px rgba(20,57,88,.08)!important;
+    overflow:hidden!important;
+  }
+  #dashboard .dashboard-grid > section.card:not(.opening-overall-card) {
+    border-color:#d3e5f3!important;
+    background:linear-gradient(145deg,#ffffff 0%,#f6fbff 100%)!important;
+  }
+  #dashboard .dashboard-grid > section.card > h3 {
+    flex:0 0 auto!important;
+    min-width:0!important;
+    margin:0 0 5px!important;
+    padding:0 0 7px!important;
+    border-bottom:1px solid #dcefe9!important;
+    font-family:inherit!important;
+    font-size:22px!important;
+    line-height:1.18!important;
+    font-weight:850!important;
+    letter-spacing:-.25px!important;
+    color:#075e57!important;
+    overflow-wrap:anywhere!important;
+  }
+  #dashboard .dashboard-grid > section.card:not(.opening-overall-card) > h3 {
+    color:#12395f!important;
+    border-bottom-color:#e1edf5!important;
+  }
+  #dashboard .dashboard-grid > section.card > p.muted {
+    flex:0 0 auto!important;
+    margin:0 0 10px!important;
+    font-family:inherit!important;
+    font-size:11px!important;
+    line-height:1.2!important;
+    font-weight:700!important;
+    color:#426481!important;
+  }
+  #dashboard .opening-kpis-in-card {
+    display:grid!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    align-items:stretch!important;
+    gap:9px!important;
+    width:100%!important;
+    min-width:0!important;
+    margin:0!important;
+  }
+  #dashboard .opening-kpis-in-card > .opening-kpi {
+    position:relative!important;
+    display:flex!important;
+    flex-direction:row!important;
+    align-items:center!important;
+    justify-content:flex-start!important;
+    gap:8px!important;
+    width:100%!important;
+    min-width:0!important;
+    height:88px!important;
+    min-height:88px!important;
+    max-height:88px!important;
+    margin:0!important;
+    padding:9px!important;
+    box-sizing:border-box!important;
+    border:1px solid #b9dfdc!important;
+    border-radius:13px!important;
+    background:linear-gradient(145deg,#ffffff 0%,#eafaf6 72%,#c8f5e9 100%)!important;
+    box-shadow:0 2px 8px rgba(7,94,87,.07)!important;
+    overflow:hidden!important;
+  }
+  #dashboard .opening-kpis-in-card > .opening-kpi:after {
+    content:""!important;
+    position:absolute!important;
+    right:-12px!important;
+    bottom:-25px!important;
+    width:82px!important;
+    height:54px!important;
+    border-radius:60% 0 0 0!important;
+    background:linear-gradient(135deg,rgba(13,190,170,.08),rgba(28,221,183,.30))!important;
+    pointer-events:none!important;
+  }
+  #dashboard .opening-kpi .kpi-icon {
+    display:grid!important;
+    place-items:center!important;
+    width:36px!important;
+    height:36px!important;
+    min-width:36px!important;
+    flex:0 0 36px!important;
+    border-radius:10px!important;
+    background:linear-gradient(145deg,#e7f7fa,#d5f0ef)!important;
+    font-size:20px!important;
+    line-height:1!important;
+  }
+  #dashboard .opening-kpi .kpi-copy {
+    display:block!important;
+    flex:1 1 auto!important;
+    min-width:0!important;
+    max-width:100%!important;
+    position:relative!important;
+    z-index:1!important;
+  }
+  #dashboard .opening-kpi .kpi-copy small {
+    display:block!important;
+    margin:0 0 3px!important;
+    color:#28665f!important;
+    font-family:inherit!important;
+    font-size:10px!important;
+    line-height:1.15!important;
+    font-weight:800!important;
+    white-space:normal!important;
+    overflow-wrap:anywhere!important;
+  }
+  #dashboard .opening-kpi .kpi-copy strong {
+    display:block!important;
+    margin:0!important;
+    color:#12395f!important;
+    font-family:inherit!important;
+    font-size:25px!important;
+    line-height:1.05!important;
+    font-weight:900!important;
+    letter-spacing:-.45px!important;
+    white-space:nowrap!important;
+  }
+  #dashboard .opening-kpis-in-card > .opening-kpi:nth-child(4) .kpi-copy strong {
+    font-size:22px!important;
+    letter-spacing:-.6px!important;
+  }
+  #dashboard .dashboard-grid > section.card:not(.opening-overall-card) .gpc-donut-layout {
+    display:grid!important;
+    grid-template-columns:minmax(0, .95fr) minmax(0, 1.15fr)!important;
+    align-items:center!important;
+    gap:8px!important;
+    width:100%!important;
+    height:174px!important;
+    min-height:174px!important;
+    max-height:174px!important;
+    min-width:0!important;
+    margin:0!important;
+  }
+  #dashboard .gpc-donut {
+    width:140px!important;
+    height:140px!important;
+    min-width:0!important;
+    min-height:140px!important;
+    max-width:100%!important;
+    max-height:140px!important;
+    margin:auto!important;
+  }
+  #dashboard .gpc-donut-hole strong {font-size:25px!important;line-height:1.05!important}
+  #dashboard .gpc-donut-hole span {font-size:9px!important;line-height:1.15!important}
+  #dashboard .gpc-donut-legend {
+    display:flex!important;
+    flex-direction:column!important;
+    justify-content:center!important;
+    gap:7px!important;
+    min-width:0!important;
+  }
+  #dashboard .gpc-donut-legend-row {
+    display:grid!important;
+    grid-template-columns:10px minmax(0,1fr) auto!important;
+    align-items:center!important;
+    gap:5px!important;
+    min-width:0!important;
+    font-size:9px!important;
+    line-height:1.15!important;
+    overflow-wrap:anywhere!important;
+  }
+  #dashboard .gpc-donut-legend-row > strong {font-size:12px!important;white-space:nowrap!important}
+  #dashboard .gpc-donut-legend-row > small {grid-column:2/-1;font-size:8px!important;line-height:1.1!important}
+  #dashboard .opening-store-card {
+    margin:0!important;
+    padding:15px!important;
+    border:1px solid #d3e5f3!important;
+    border-radius:16px!important;
+    background:linear-gradient(145deg,#ffffff 0%,#f6fbff 100%)!important;
+    box-shadow:0 3px 12px rgba(20,57,88,.08)!important;
+    box-sizing:border-box!important;
+  }
+  #dashboard .opening-store-card > h3 {
+    margin:0 0 8px!important;
+    padding-bottom:7px!important;
+    border-bottom:1px solid #e1edf5!important;
+    font-size:18px!important;
+    line-height:1.2!important;
+    color:#12395f!important;
+  }
+  #dashboard .opening-progress-legend {
+    gap:12px!important;
+    padding:7px 10px!important;
+    border:1px solid #dce8ef!important;
+    border-radius:10px!important;
+    background:#f1f7fa!important;
+    font-size:9px!important;
+  }
+}
+@media (max-width:900px) {
+  #dashboard .dashboard-grid {grid-template-columns:1fr!important;gap:10px!important}
+  #dashboard .dashboard-grid > section.card {height:auto!important;min-height:260px!important;max-height:none!important}
+  #dashboard .opening-kpis-in-card {grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  #dashboard .opening-kpis-in-card > .opening-kpi {height:88px!important;min-height:88px!important;max-height:88px!important}
+  #dashboard .dashboard-grid > section.card:not(.opening-overall-card) .gpc-donut-layout {height:auto!important;min-height:174px!important;max-height:none!important}
+}
+@media (max-width:520px) {
+  #dashboard .opening-kpis-in-card {grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+  #dashboard .opening-kpi .kpi-copy small {font-size:9px!important}
+  #dashboard .opening-kpi .kpi-copy strong {font-size:22px!important}
+  #dashboard .opening-kpis-in-card > .opening-kpi:nth-child(4) .kpi-copy strong {font-size:19px!important}
+}
+
+
+/* FINAL PATCH — Dashboard Pembukaan follows the existing Dashboard Perlengkapan visual reference.
+   CSS only: no HTML, JavaScript, data, calculations, events, navigation or Supabase changes. */
+@media (min-width: 901px) {
+  /* Match the left-aligned page title and vertical rhythm of Dashboard Perlengkapan. */
+  #dashboard > .pagehead {
+    display:flex !important;
+    align-items:center !important;
+    justify-content:flex-start !important;
+    height:45px !important;
+    min-height:45px !important;
+    margin:0 0 12px !important;
+    padding:0 0 12px !important;
+    border-bottom:1px solid #dce6ef !important;
+    box-sizing:border-box !important;
+    text-align:left !important;
+  }
+  #dashboard > .pagehead > div {
+    width:auto !important;
+    text-align:left !important;
+  }
+  #dashboard > .pagehead h2 {
+    position:relative !important;
+    top:6px !important;
+    margin:0 !important;
+    font-size:26px !important;
+    line-height:1.2 !important;
+    font-weight:850 !important;
+    letter-spacing:-.45px !important;
+    text-align:left !important;
+    color:#12395f !important;
+  }
+
+  /* Main panel geometry: same compact 260px height and column proportions. */
+  #dashboard .dashboard-grid {
+    display:grid !important;
+    grid-template-columns:minmax(0,1.28fr) minmax(0,1fr) !important;
+    gap:12px !important;
+    align-items:stretch !important;
+    margin:0 0 12px !important;
+  }
+  #dashboard .dashboard-grid > section.card {
+    display:flex !important;
+    flex-direction:column !important;
+    min-width:0 !important;
+    width:100% !important;
+    height:260px !important;
+    min-height:260px !important;
+    max-height:260px !important;
+    box-sizing:border-box !important;
+    padding:16px 18px !important;
+    margin:0 !important;
+    border-radius:16px !important;
+    overflow:hidden !important;
+  }
+  #dashboard .dashboard-grid > section.card.opening-overall-card {
+    border:1px solid #b9dfdc !important;
+    background:linear-gradient(145deg,#ffffff 0%,#f4fcf9 100%) !important;
+    box-shadow:0 3px 12px rgba(20,57,88,.08) !important;
+  }
+  #dashboard .dashboard-grid > section.card:not(.opening-overall-card) {
+    border:1px solid #d3e5f3 !important;
+    background:linear-gradient(145deg,#ffffff 0%,#f6fbff 100%) !important;
+    box-shadow:0 3px 12px rgba(20,57,88,.08) !important;
+  }
+
+  /* Headings and captions use the same hierarchy as the approved reference. */
+  #dashboard .dashboard-grid > section.card > h3 {
+    flex:0 0 auto !important;
+    min-width:0 !important;
+    margin:0 0 5px !important;
+    padding:0 0 7px !important;
+    border-bottom:1px solid #dcefe9 !important;
+    font-family:inherit !important;
+    font-size:23px !important;
+    line-height:1.15 !important;
+    font-weight:850 !important;
+    letter-spacing:-.25px !important;
+    color:#075e57 !important;
+    overflow-wrap:anywhere !important;
+  }
+  #dashboard .dashboard-grid > section.card:not(.opening-overall-card) > h3 {
+    color:#12395f !important;
+    border-bottom-color:#e1edf5 !important;
+  }
+  #dashboard .dashboard-grid > section.card > p.muted {
+    flex:0 0 auto !important;
+    margin:0 0 12px !important;
+    font-family:inherit !important;
+    font-size:14px !important;
+    line-height:1.2 !important;
+    font-weight:700 !important;
+    color:#426481 !important;
+  }
+
+  /* Four KPI cards: exact agreed dimensions, consistent sizing and no text overflow. */
+  #dashboard .opening-kpis-in-card {
+    display:grid !important;
+    grid-template-columns:repeat(4,150px) !important;
+    justify-content:start !important;
+    align-items:stretch !important;
+    gap:10px !important;
+    width:100% !important;
+    min-width:0 !important;
+    margin:0 !important;
+  }
+  #dashboard .opening-kpis-in-card > .opening-kpi {
+    position:relative !important;
+    display:flex !important;
+    flex-direction:row !important;
+    align-items:center !important;
+    justify-content:flex-start !important;
+    gap:8px !important;
+    width:150px !important;
+    min-width:150px !important;
+    max-width:150px !important;
+    height:88px !important;
+    min-height:88px !important;
+    max-height:88px !important;
+    margin:0 !important;
+    padding:8px !important;
+    box-sizing:border-box !important;
+    border:1px solid #b9dfdc !important;
+    border-radius:13px !important;
+    background:linear-gradient(145deg,#ffffff 0%,#eafaf6 72%,#c8f5e9 100%) !important;
+    box-shadow:0 2px 8px rgba(7,94,87,.07) !important;
+    overflow:hidden !important;
+  }
+  #dashboard .opening-kpis-in-card > .opening-kpi:after {
+    content:"" !important;
+    position:absolute !important;
+    right:-12px !important;
+    bottom:-25px !important;
+    width:82px !important;
+    height:54px !important;
+    border-radius:60% 0 0 0 !important;
+    background:linear-gradient(135deg,rgba(13,190,170,.08),rgba(28,221,183,.30)) !important;
+    pointer-events:none !important;
+  }
+  #dashboard .opening-kpi .kpi-icon {
+    display:grid !important;
+    place-items:center !important;
+    width:42px !important;
+    height:42px !important;
+    min-width:42px !important;
+    max-width:42px !important;
+    flex:0 0 42px !important;
+    border-radius:10px !important;
+    background:linear-gradient(145deg,#e7f7fa,#d5f0ef) !important;
+    font-size:22px !important;
+    line-height:1 !important;
+  }
+  #dashboard .opening-kpi .kpi-copy {
+    display:block !important;
+    position:relative !important;
+    z-index:1 !important;
+    flex:1 1 auto !important;
+    min-width:0 !important;
+    max-width:calc(100% - 50px) !important;
+    overflow:hidden !important;
+  }
+  #dashboard .opening-kpi .kpi-copy small {
+    display:block !important;
+    margin:0 0 3px !important;
+    color:#28665f !important;
+    font-family:inherit !important;
+    font-size:11px !important;
+    line-height:1.15 !important;
+    font-weight:800 !important;
+    white-space:normal !important;
+    overflow-wrap:anywhere !important;
+  }
+  #dashboard .opening-kpi .kpi-copy strong,
+  #dashboard .opening-kpis-in-card > .opening-kpi:nth-child(4) .kpi-copy strong {
+    display:block !important;
+    max-width:100% !important;
+    margin:0 !important;
+    color:#12395f !important;
+    font-family:inherit !important;
+    font-size:27px !important;
+    line-height:1.05 !important;
+    font-weight:900 !important;
+    letter-spacing:-.8px !important;
+    white-space:nowrap !important;
+  }
+}
+
+@media (max-width: 900px) {
+  #dashboard > .pagehead {justify-content:flex-start !important;text-align:left !important;}
+  #dashboard > .pagehead > div {text-align:left !important;}
+  #dashboard > .pagehead h2 {font-size:26px !important;line-height:1.2 !important;text-align:left !important;}
+  #dashboard .dashboard-grid {grid-template-columns:1fr !important;gap:10px !important;}
+  #dashboard .dashboard-grid > section.card {height:auto !important;min-height:260px !important;max-height:none !important;}
+  #dashboard .opening-kpis-in-card {grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:10px !important;}
+  #dashboard .opening-kpis-in-card > .opening-kpi {width:100% !important;min-width:0 !important;max-width:none !important;height:88px !important;min-height:88px !important;max-height:88px !important;}
+}
+@media (max-width: 520px) {
+  #dashboard .dashboard-grid > section.card {padding:12px !important;}
+  #dashboard .dashboard-grid > section.card > h3 {font-size:20px !important;}
+  #dashboard .dashboard-grid > section.card > p.muted {font-size:12px !important;}
+  #dashboard .opening-kpi .kpi-copy small {font-size:10px !important;}
+  #dashboard .opening-kpi .kpi-copy strong,
+  #dashboard .opening-kpis-in-card > .opening-kpi:nth-child(4) .kpi-copy strong {font-size:23px !important;}
+}
+
+
+/* ==========================================================================
+   GPC — CANONICAL DASHBOARD VISUAL SYSTEM
+   Shared rules for Dashboard Pembukaan and Dashboard Perlengkapan.
+   This final layer intentionally overrides legacy dashboard-specific rules.
+   No data, rendering, navigation, or business logic is changed.
+   ========================================================================== */
+
+html body #dashboard .dashboard-grid,
+html body #equipmentDashContent .eq-main {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr) !important;
+  gap: 12px !important;
+  align-items: stretch !important;
+  margin: 0 0 12px !important;
+  min-width: 0 !important;
+}
+
+html body #dashboard .dashboard-grid > section.card,
+html body #equipmentDashContent .eq-main > .eq-card {
+  display: flex !important;
+  flex-direction: column !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  height: 260px !important;
+  min-height: 260px !important;
+  max-height: 260px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 12px !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+  box-shadow: 0 3px 12px rgba(20, 57, 88, .08) !important;
+}
+
+html body #dashboard .dashboard-grid > section.card.opening-overall-card,
+html body #equipmentDashContent .eq-main > .eq-card.eq-overall-card {
+  border: 1px solid #b9dfdc !important;
+  background: linear-gradient(145deg, #ffffff 0%, #f4fcf9 100%) !important;
+}
+
+html body #dashboard .dashboard-grid > section.card:not(.opening-overall-card),
+html body #equipmentDashContent .eq-main > .eq-card:not(.eq-overall-card) {
+  border: 1px solid #d3e5f3 !important;
+  background: linear-gradient(145deg, #ffffff 0%, #f6fbff 100%) !important;
+}
+
+html body #dashboard .dashboard-grid > section.card > h3,
+html body #equipmentDashContent .eq-main > .eq-card > h3 {
+  flex: 0 0 auto !important;
+  min-width: 0 !important;
+  margin: 0 0 5px !important;
+  padding: 0 0 7px !important;
+  border-bottom: 1px solid #dcefe9 !important;
+  color: #075b50 !important;
+  font-family: inherit !important;
+  font-size: 20px !important;
+  font-weight: 850 !important;
+  line-height: 1.15 !important;
+  letter-spacing: -.25px !important;
+}
+
+html body #dashboard .dashboard-grid > section.card:not(.opening-overall-card) > h3,
+html body #equipmentDashContent .eq-main > .eq-card:not(.eq-overall-card) > h3 {
+  color: #12395f !important;
+  border-bottom-color: #e1edf5 !important;
+}
+
+html body #dashboard .dashboard-grid > section.card > p.muted,
+html body #equipmentDashContent .eq-main > .eq-card > .eq-caption {
+  flex: 0 0 auto !important;
+  min-width: 0 !important;
+  margin: 0 0 10px !important;
+  color: #47736e !important;
+  font-family: inherit !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+}
+
+html body #dashboard .dashboard-grid > section.card:not(.opening-overall-card) > p.muted,
+html body #equipmentDashContent .eq-main > .eq-card:not(.eq-overall-card) > .eq-caption {
+  color: #426481 !important;
+}
+
+/* Four equal KPI tiles: same grid, dimensions, icon, label and value scale. */
+html body #dashboard .opening-kpis-in-card,
+html body #equipmentDashContent .eq-main > .eq-overall-card .eq-overview {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  align-items: stretch !important;
+  gap: 10px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  flex: 0 0 auto !important;
+}
+
+html body #dashboard .opening-kpis-in-card > .opening-kpi,
+html body #equipmentDashContent .eq-main > .eq-overall-card .eq-overview > .eq-kpi {
+  position: relative !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  height: 88px !important;
+  min-height: 88px !important;
+  max-height: 88px !important;
+  margin: 0 !important;
+  padding: 8px !important;
+  border: 1px solid #b9dfdc !important;
+  border-radius: 13px !important;
+  background: linear-gradient(145deg, #ffffff 0%, #eafaf6 72%, #c8f5e9 100%) !important;
+  box-shadow: 0 2px 8px rgba(7, 94, 87, .07) !important;
+  overflow: hidden !important;
+}
+
+html body #dashboard .opening-kpis-in-card > .opening-kpi::after,
+html body #equipmentDashContent .eq-main > .eq-overall-card .eq-overview > .eq-kpi::after {
+  content: "" !important;
+  position: absolute !important;
+  right: -12px !important;
+  bottom: -25px !important;
+  width: 82px !important;
+  height: 54px !important;
+  border-radius: 60% 0 0 0 !important;
+  background: linear-gradient(135deg, rgba(13,190,170,.08), rgba(28,221,183,.30)) !important;
+  pointer-events: none !important;
+}
+
+html body #dashboard .opening-kpi .kpi-icon,
+html body #equipmentDashContent .eq-main > .eq-overall-card .eq-overview .eq-icon {
+  display: grid !important;
+  place-items: center !important;
+  box-sizing: border-box !important;
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  max-width: 36px !important;
+  flex: 0 0 36px !important;
+  border-radius: 10px !important;
+  background: linear-gradient(145deg, #e7f7fa, #d5f0ef) !important;
+  color: #087e83 !important;
+  font-size: 20px !important;
+  line-height: 1 !important;
+}
+
+html body #dashboard .opening-kpi .kpi-copy,
+html body #equipmentDashContent .eq-main > .eq-overall-card .eq-overview .eq-kpi > div {
+  position: relative !important;
+  z-index: 1 !important;
+  display: block !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  max-width: calc(100% - 44px) !important;
+  overflow: hidden !important;
+}
+
+html body #dashboard .opening-kpi .kpi-copy small,
+html body #equipmentDashContent .eq-main > .eq-overall-card .eq-overview .eq-kpi small {
+  display: block !important;
+  margin: 0 0 3px !important;
+  color: #28665f !important;
+  font-family: inherit !important;
+  font-size: 10px !important;
+  font-weight: 800 !important;
+  line-height: 1.15 !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+}
+
+html body #dashboard .opening-kpi .kpi-copy strong,
+html body #equipmentDashContent .eq-main > .eq-overall-card .eq-overview .eq-kpi strong {
+  display: block !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  color: #12395f !important;
+  font-family: inherit !important;
+  font-size: 23px !important;
+  font-weight: 900 !important;
+  line-height: 1.05 !important;
+  letter-spacing: -.45px !important;
+  white-space: nowrap !important;
+}
+
+html body #dashboard .opening-kpis-in-card > .opening-kpi:nth-child(4) .kpi-copy strong,
+html body #equipmentDashContent .eq-main > .eq-overall-card .eq-overview > .eq-kpi:nth-child(4) strong {
+  font-size: 21px !important;
+  letter-spacing: -.55px !important;
+}
+
+/* Equal donut/chart geometry and typography. */
+html body #dashboard .dashboard-grid > section.card:not(.opening-overall-card) .gpc-donut-layout,
+html body #equipmentDashContent .eq-main > .eq-card:not(.eq-overall-card) .gpc-donut-layout {
+  display: grid !important;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.15fr) !important;
+  align-items: center !important;
+  justify-items: stretch !important;
+  gap: 8px !important;
+  width: 100% !important;
+  height: 174px !important;
+  min-height: 174px !important;
+  max-height: 174px !important;
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+  overflow: hidden !important;
+}
+
+html body #dashboard .gpc-donut,
+html body #equipmentDashContent .gpc-donut {
+  width: 140px !important;
+  height: 140px !important;
+  min-width: 0 !important;
+  min-height: 140px !important;
+  max-width: 100% !important;
+  max-height: 140px !important;
+  margin: auto !important;
+}
+
+html body #dashboard .gpc-donut-legend,
+html body #equipmentDashContent .gpc-donut-legend {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  min-width: 0 !important;
+}
+
+html body #dashboard .gpc-donut-legend-row,
+html body #equipmentDashContent .gpc-donut-legend-row {
+  display: grid !important;
+  grid-template-columns: 10px minmax(0, 1fr) auto !important;
+  align-items: center !important;
+  gap: 5px !important;
+  min-width: 0 !important;
+  font-size: 9px !important;
+  line-height: 1.15 !important;
+  overflow-wrap: anywhere !important;
+}
+
+html body #dashboard .gpc-donut-legend-row > strong,
+html body #equipmentDashContent .gpc-donut-legend-row > strong {
+  font-size: 12px !important;
+  white-space: nowrap !important;
+}
+
+html body #dashboard .gpc-donut-legend-row > small,
+html body #equipmentDashContent .gpc-donut-legend-row > small {
+  grid-column: 2 / -1 !important;
+  font-size: 8px !important;
+  line-height: 1.1 !important;
+}
+
+/* Match the page title baseline and typography. */
+html body #dashboard > .pagehead,
+html body #equipment-dashboard > .pagehead {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  box-sizing: border-box !important;
+  height: 45px !important;
+  min-height: 45px !important;
+  margin: 0 0 12px !important;
+  padding: 0 0 12px !important;
+  border-bottom: 1px solid #dce6ef !important;
+}
+
+html body #dashboard > .pagehead h2,
+html body #equipment-dashboard > .pagehead h2,
+html body #dashboard > .pagehead > div > h2 {
+  position: static !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #12395f !important;
+  font-family: inherit !important;
+  font-size: 26px !important;
+  font-weight: 850 !important;
+  line-height: 1.2 !important;
+  letter-spacing: -.35px !important;
+  text-align: left !important;
+}
+
+/* Keep the approved four-column layout on desktop; collapse cleanly on small screens. */
+@media (max-width: 900px) {
+  html body #dashboard .dashboard-grid,
+  html body #equipmentDashContent .eq-main {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  html body #dashboard .dashboard-grid > section.card,
+  html body #equipmentDashContent .eq-main > .eq-card {
+    height: auto !important;
+    min-height: 260px !important;
+    max-height: none !important;
+  }
+  html body #dashboard .dashboard-grid > section.card:not(.opening-overall-card) .gpc-donut-layout,
+  html body #equipmentDashContent .eq-main > .eq-card:not(.eq-overall-card) .gpc-donut-layout {
+    height: 174px !important;
+    min-height: 174px !important;
+    max-height: 174px !important;
+  }
+}
+
+@media (max-width: 620px) {
+  html body #dashboard .opening-kpis-in-card,
+  html body #equipmentDashContent .eq-main > .eq-overall-card .eq-overview {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+  html body #dashboard .opening-kpis-in-card > .opening-kpi,
+  html body #equipmentDashContent .eq-main > .eq-overall-card .eq-overview > .eq-kpi {
+    height: 88px !important;
+    min-height: 88px !important;
+    max-height: 88px !important;
+  }
+  html body #dashboard .dashboard-grid > section.card,
+  html body #equipmentDashContent .eq-main > .eq-card {
+    padding: 12px !important;
+  }
+}
+
+
+/* Balance the unused vertical area in the 260px KPI summary panels. */
+html body #dashboard .opening-kpis-in-card,
+html body #equipmentDashContent .eq-main > .eq-overall-card .eq-overview {
+  margin-top: auto !important;
+  margin-bottom: auto !important;
+}
+
