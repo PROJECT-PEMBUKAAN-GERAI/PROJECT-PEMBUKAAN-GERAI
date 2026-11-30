@@ -6605,3 +6605,20 @@ body:has(#gpc-progress-q4-q1-page:not([hidden])) .navwrap,
 body:has(#gpc-progress-q4-q1-page:not([hidden])) #subnav {
   display: none !important;
 }
+
+
+/* SUMMARY ONLY: let the embedded report expand to its full content height. */
+#summary{
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  overflow:visible!important;
+}
+#summaryExactFrame{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  overflow:visible!important;
+}
