@@ -217,10 +217,11 @@ position:absolute;right:-20px;top:-24px;width:86px;height:86px;border-radius:50%
 @media(max-width:680px){main{margin:10px auto!important;padding:0 8px!important}.summary-three-columns{grid-template-columns:minmax(0,1fr)!important;gap:9px!important;height:auto!important}.summary-column{height:auto!important;min-height:0!important;max-height:none!important}.summary-column #view-bpd,.summary-column #view-ga,.summary-column #view-hc{overflow:visible!important;max-height:none!important}.sum-chart-card{grid-template-columns:135px minmax(0,1fr)}.sum-donut{width:135px;height:135px}.sum-rank-name{font-size:10px}.sum-rank-detail{font-size:8px}.sum-rank-value{font-size:9px}.sum-insight-item span{font-size:9px}}
 /* MPP ONLY — approved Progress MPP concept; other summary views remain unchanged */
 .sum-mpp-dashboard .sum-section{padding:9px}
-.sum-mpp-kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0 0 8px}
-.sum-mpp-kpis&gt;div{padding:7px 9px;border:1px solid #cfe0f3;border-radius:9px;background:linear-gradient(135deg,#f8fbff,#edf5fd)}
-.sum-mpp-kpis small{font-size:9px;color:#385b7d;font-weight:800}
-.sum-mpp-kpis strong{font-size:19px;color:#102c55;line-height:1.15}
+.sum-mpp-kpis{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:0 0 8px}
+.sum-mpp-kpis&gt;div:nth-child(1){order:1}.sum-mpp-kpis&gt;div:nth-child(4){order:2}.sum-mpp-kpis&gt;div:nth-child(3){order:3}.sum-mpp-kpis&gt;div:nth-child(2){order:4}
+.sum-mpp-kpis&gt;div{min-width:0;border:1px solid #e5edf3;background:#f7fafc;border-radius:7px;padding:6px 7px}
+.sum-mpp-kpis small{display:block;color:#71869a;font-size:8px;font-weight:700;letter-spacing:.2px}
+.sum-mpp-kpis strong{display:block;color:#164768;font-size:15px;font-weight:850;line-height:1.25;overflow-wrap:anywhere}
 .sum-mpp-chart{grid-template-columns:150px minmax(0,1fr);gap:8px;padding:5px 3px 7px}
 .sum-mpp-chart .sum-donut{width:150px;height:150px;max-width:150px}
 .sum-mpp-chart .sum-legend{gap:7px}
@@ -238,7 +239,7 @@ position:absolute;right:-20px;top:-24px;width:86px;height:86px;border-radius:50%
 .sum-mpp-dashboard .sum-rank-name{font-size:10px}
 .sum-mpp-dashboard .sum-rank-value{font-size:10px}
 .sum-mpp-dashboard .sum-rank-track{height:6px}
-@media(max-width:680px){.sum-mpp-chart{grid-template-columns:135px minmax(0,1fr)}.sum-mpp-chart .sum-donut{width:135px;height:135px;max-width:135px}.sum-mpp-extra&gt;div{padding:5px 4px}.sum-mpp-extra small{font-size:7px}.sum-mpp-extra strong{font-size:12px}}
+@media(max-width:680px){.sum-mpp-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.sum-mpp-chart{grid-template-columns:135px minmax(0,1fr)}.sum-mpp-chart .sum-donut{width:135px;height:135px;max-width:135px}.sum-mpp-extra&gt;div{padding:5px 4px}.sum-mpp-extra small{font-size:7px}.sum-mpp-extra strong{font-size:12px}}
 
 
 &lt;/style&gt;&lt;style id=&quot;gpc-v9-summary-compact-controls&quot;&gt;
@@ -490,9 +491,9 @@ function mppStoreRanking(){
   return {...x,pct:x.need?(x.join+x.mpe)/x.need*100:0,shortageText,detail:&#x27;MPP: &#x27;+x.need+&#x27; | JOIN: &#x27;+x.join+&#x27; | MPE: &#x27;+x.mpe};
  }).sort((a,b)=&gt;b.pct-a.pct||a.name.localeCompare(b.name));
 }
-function mppInsight(rank,need,join,gap){
- const low=rank.slice(-3).reverse(),lowNames=low.length?low.map(x=&gt;x.name+&#x27; (&#x27;+pctText(x.pct)+&#x27;)&#x27;).join(&#x27;, &#x27;):&#x27;belum tersedia&#x27;,overall=need?join/need*100:0;
- return `&lt;div class=&quot;sum-insight-item&quot;&gt;&lt;b&gt;INSIGHT UTAMA&lt;/b&gt;&lt;span&gt;Pemenuhan manpower keseluruhan ${pctText(overall)}: ${join} JOIN dari ${need} kebutuhan, dengan GAP ${gap} posisi.&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;sum-insight-item&quot;&gt;&lt;b&gt;REKOMENDASI ACTION&lt;/b&gt;&lt;span&gt;Prioritaskan pemenuhan posisi pada gerai dengan rasio JOIN terendah: ${lowNames}.&lt;/span&gt;&lt;/div&gt;`;
+function mppInsight(rank,need,join,gap,mpe){
+ const low=rank.filter(x=&gt;x.pct&lt;100).slice(-3).reverse(),lowNames=low.length?low.map(x=&gt;x.name+&#x27; (&#x27;+pctText(x.pct)+&#x27;)&#x27;).join(&#x27;, &#x27;):&#x27;seluruh gerai sudah memenuhi kebutuhan&#x27;,overall=need?(join+mpe)/need*100:0;
+ return `&lt;div class=&quot;sum-insight-item&quot;&gt;&lt;b&gt;INSIGHT UTAMA&lt;/b&gt;&lt;span&gt;Pemenuhan manpower keseluruhan ${pctText(overall)}: ${join} JOIN + ${mpe} MPE dari ${need} kebutuhan, dengan GAP ${gap} posisi.&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;sum-insight-item&quot;&gt;&lt;b&gt;REKOMENDASI ACTION&lt;/b&gt;&lt;span&gt;Prioritaskan pemenuhan posisi pada gerai dengan persentase pemenuhan terendah: ${lowNames}.&lt;/span&gt;&lt;/div&gt;`;
 }
 function render(view,target){let el=target||document.getElementById(&#x27;view&#x27;);
  if(view===&#x27;bpd&#x27;){
@@ -514,8 +515,10 @@ function render(view,target){let el=target||document.getElementById(&#x27;view&#
   const miniStats=[[&#x27;PELAMAR&#x27;,HCTOTAL[4],&#x27;#55b9ed&#x27;],[&#x27;INTERVIEW 1&#x27;,HCTOTAL[5],&#x27;#9b7af0&#x27;],[&#x27;INTERVIEW 2&#x27;,HCTOTAL[6],&#x27;#b18af4&#x27;]];
   const stats=`&lt;div class=&quot;sum-mpp-extra&quot;&gt;${miniStats.map(x=&gt;`&lt;div&gt;&lt;span style=&quot;background:${x[2]}&quot;&gt;&lt;/span&gt;&lt;small&gt;${x[0]}&lt;/small&gt;&lt;strong&gt;${Number(x[1])||0}&lt;/strong&gt;&lt;/div&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;`;
   const addShortage=x=&gt;x.detail+(x.shortageText?` &lt;span style=&quot;display:inline-block;margin-left:5px;padding:2px 6px;border-radius:10px;background:#fff0d8;color:#9a4b08;font-weight:800;font-size:10px;white-space:normal&quot;&gt;${x.shortageText}&lt;/span&gt;`:&#x27;&#x27;);
-  const highlights=highlightHtml(best.map(x=&gt;({...x,detail:addShortage(x)})),&#x27;5 GERAI PEMENUHAN TERTINGGI&#x27;,&#x27;high&#x27;)+highlightHtml(worst.map(x=&gt;({...x,detail:addShortage(x)})),&#x27;5 GERAI PEMENUHAN TERENDAH&#x27;,&#x27;low&#x27;);
-  el.innerHTML=`&lt;div class=&quot;sum-dashboard sum-mpp-dashboard&quot;&gt;${summarySection(&#x27;01 · GRAFIK PEMENUHAN MPP&#x27;,`${kpis}${chart}${stats}`)}${summarySection(&#x27;02 · HIGHLIGHT GERAI&#x27;,highlights)}&lt;/div&gt;`;
+  const bottomNote=`&lt;div class=&quot;sum-insight-item&quot; style=&quot;margin-top:5px&quot;&gt;&lt;span&gt;Hanya ${worst.length} gerai yang masih memiliki GAP pemenuhan MPP, sehingga hanya ${worst.length} gerai yang ditampilkan pada daftar BOTTOM 5.&lt;/span&gt;&lt;/div&gt;`;
+  const highlights=highlightHtml(best.map(x=&gt;({...x,detail:addShortage(x)})),&#x27;5 GERAI PEMENUHAN TERTINGGI&#x27;,&#x27;high&#x27;)+highlightHtml(worst.map(x=&gt;({...x,detail:addShortage(x)})),&#x27;5 GERAI PEMENUHAN TERENDAH&#x27;,&#x27;low&#x27;)+bottomNote;
+  const insights=`&lt;div class=&quot;sum-insights&quot;&gt;${mppInsight(rank,need,join,gap,mpe)}&lt;/div&gt;`;
+  el.innerHTML=`&lt;div class=&quot;sum-dashboard sum-mpp-dashboard&quot;&gt;${summarySection(&#x27;01 · GRAFIK PEMENUHAN MPP&#x27;,`${kpis}${chart}${stats}`)}${summarySection(&#x27;02 · HIGHLIGHT GERAI&#x27;,highlights)}${summarySection(&#x27;03 · INSIGHT &amp;amp; ACTION&#x27;,insights)}&lt;/div&gt;`;
  }
 }
 render(&#x27;bpd&#x27;,document.getElementById(&#x27;view-bpd&#x27;));render(&#x27;ga&#x27;,document.getElementById(&#x27;view-ga&#x27;));render(&#x27;hc&#x27;,document.getElementById(&#x27;view-hc&#x27;));window.addEventListener(&#x27;message&#x27;,e=&gt;{const msg=e.data||{};if(msg.type===&#x27;SUMMARY_PROGRESS_UPDATE&#x27;){OPENING_PROGRESS_ROWS=msg.opening||[];EQUIPMENT_PROGRESS_ROWS=msg.equipment||[];EQUIPMENT_PROGRESS_AVG_OVERRIDE=Number.isFinite(Number(msg.equipmentProgressPct))?Number(msg.equipmentProgressPct):null;render(&#x27;bpd&#x27;,document.getElementById(&#x27;view-bpd&#x27;));render(&#x27;ga&#x27;,document.getElementById(&#x27;view-ga&#x27;));}});
