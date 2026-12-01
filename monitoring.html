@@ -387,6 +387,16 @@ main{height:auto!important;min-height:0!important;max-height:none!important;over
   .summary-column{height:auto!important;min-height:0!important;max-height:none!important}
 }
 &lt;/style&gt;
+
+&lt;style id=&quot;gpc-summary-content-fit-final&quot;&gt;
+/* SUMMARY VISUAL ONLY: each column ends after its own last rendered information. Intrinsic sizing prevents clipping. */
+.summary-three-columns{height:auto!important;min-height:0!important;max-height:none!important;align-items:start!important;grid-auto-rows:max-content!important;overflow:visible!important}
+.summary-column{height:auto!important;min-height:0!important;max-height:none!important;align-self:start!important;overflow:visible!important;padding-bottom:4px!important}
+.summary-column #view-bpd,.summary-column #view-ga,.summary-column #view-hc{height:auto!important;min-height:0!important;max-height:none!important;flex:0 0 auto!important;overflow:visible!important;padding-bottom:0!important;margin-bottom:0!important}
+.sum-dashboard,.sum-section,.sum-highlight-block,.sum-insights{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important}
+@media(max-width:1050px){.summary-three-columns{grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}}
+@media(max-width:680px){.summary-three-columns{grid-template-columns:minmax(0,1fr)!important;align-items:start!important}.summary-column{height:auto!important;min-height:0!important;max-height:none!important}}
+&lt;/style&gt;
 &lt;/head&gt;&lt;body&gt;
 &lt;main&gt;&lt;div class=&quot;titlebar&quot;&gt;&lt;h2&gt;Summary Management&lt;/h2&gt;&lt;span class=&quot;hint&quot;&gt;Preview berdasarkan Excel acuan&lt;/span&gt;&lt;/div&gt;
 &lt;div class=&quot;summary-three-columns&quot;&gt;&lt;section class=&quot;summary-column&quot; id=&quot;summary-mpp&quot;&gt;&lt;h3&gt;PROGRESS MPP&lt;/h3&gt;&lt;div id=&quot;view-hc&quot;&gt;&lt;/div&gt;&lt;/section&gt;&lt;section class=&quot;summary-column&quot; id=&quot;summary-opening&quot;&gt;&lt;h3&gt;PROGRESS PEMBUKAAN&lt;/h3&gt;&lt;div id=&quot;view-bpd&quot;&gt;&lt;/div&gt;&lt;/section&gt;&lt;section class=&quot;summary-column&quot; id=&quot;summary-equipment&quot;&gt;&lt;h3&gt;PROGRESS PERLENGKAPAN&lt;/h3&gt;&lt;div id=&quot;view-ga&quot;&gt;&lt;/div&gt;&lt;/section&gt;&lt;/div&gt;&lt;/main&gt;
