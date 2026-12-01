@@ -6622,3 +6622,136 @@ body:has(#gpc-progress-q4-q1-page:not([hidden])) #subnav {
   max-height:none!important;
   overflow:visible!important;
 }
+
+
+/* GPC PRINT FIX — limited to Summary, Dashboard Pembukaan, Dashboard Perlengkapan */
+@media print {
+  @page { size: landscape; margin: 8mm; }
+
+  html, body {
+    width: auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  body {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Print only the view that is currently selected in the website.
+     Do not set display:block on #dashboard, #summary, or #equipment:
+     doing so overrides .project-view.hidden and prints every menu. */
+  #project-page.hidden,
+  .project-view.hidden {
+    display: none !important;
+  }
+
+  /* Summary print: the application shell and map canvas are not part of the report. */
+  body:has(#summary:not(.hidden)) .top,
+  body:has(#summary:not(.hidden)) .navwrap,
+  body:has(#summary:not(.hidden)) #map-page {
+    display: none !important;
+  }
+  /* Summary is rendered inside an iframe. The map workspace remains an
+     empty full-viewport block when Summary is selected; suppress that
+     unrelated block in print so the Summary starts on the first page. */
+  body:has(#summary:not(.hidden)) #map-page {
+    display: none !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    max-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+  }
+
+  body:has(#summary:not(.hidden)) #project-page {
+    display: block !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  body:has(#summary:not(.hidden)) #summary {
+    display: block !important;
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    break-before: avoid-page !important;
+    page-break-before: avoid !important;
+  }
+
+  main,
+  #project-page {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* Dashboard Pembukaan */
+  #dashboard {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    transform: none !important;
+    page-break-inside: auto !important;
+    break-inside: auto !important;
+  }
+  #dashboard .card,
+  #dashboard .kpi,
+  #dashboard .notice,
+  #dashboard .progressrow,
+  #dashboard .opening-store-card {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* Summary iframe */
+  #summary {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    break-before: auto !important;
+    page-break-before: auto !important;
+  }
+  #summaryExactFrame {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    border: 0 !important;
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+  }
+
+  /* Dashboard Perlengkapan iframe */
+  #equipment {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  #equipmentFrame {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin-top: 0 !important;
+    overflow: visible !important;
+    border: 0 !important;
+  }
+}

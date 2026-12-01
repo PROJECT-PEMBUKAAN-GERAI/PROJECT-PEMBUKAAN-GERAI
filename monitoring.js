@@ -20,3 +20,121 @@
     document.write(tag);
   });
 })();
+
+
+/* GPC SUMMARY PRINT ONLY
+ * Size the same-origin Summary iframe from its actual document content before
+ * Chrome paginates it. Hide only the unrelated application shell during print,
+ * then restore the exact inline styles when the print dialog closes.
+ * No application data, navigation, login, or dashboard behavior is changed.
+ */
+(function () {
+  'use strict';
+  var snapshot = null;
+
+  function isSummaryActive() {
+    var summary = document.getElementById('summary');
+    return !!(summary && !summary.classList.contains('hidden'));
+  }
+
+  function saveStyle(el) {
+    return { el: el, style: el.getAttribute('style') };
+  }
+
+  function restoreStyle(item) {
+    if (!item || !item.el) return;
+    if (item.style === null) item.el.removeAttribute('style');
+    else item.el.setAttribute('style', item.style);
+  }
+
+  function prepareSummaryPrint() {
+    if (!isSummaryActive() || snapshot) return;
+
+    var frame = document.getElementById('summaryExactFrame');
+    var doc = null;
+    try { doc = frame && frame.contentDocument; } catch (_) { doc = null; }
+    if (!frame || !doc || !doc.documentElement || !doc.body) return;
+
+    var top = document.querySelector('body > .top');
+    var nav = document.querySelector('body > .navwrap');
+    var map = document.getElementById('map-page');
+    var project = document.getElementById('project-page');
+    var summary = document.getElementById('summary');
+
+    snapshot = [
+      saveStyle(top), saveStyle(nav), saveStyle(map),
+      saveStyle(project), saveStyle(summary), saveStyle(frame),
+      saveStyle(doc.documentElement), saveStyle(doc.body),
+      saveStyle(doc.querySelector('main'))
+    ];
+
+    /* Remove unrelated application chrome and the empty map viewport. */
+    [top, nav, map].forEach(function (el) {
+      if (el) el.style.setProperty('display', 'none', 'important');
+    });
+    [project, summary].forEach(function (el) {
+      if (!el) return;
+      el.style.setProperty('display', 'block', 'important');
+      el.style.setProperty('height', 'auto', 'important');
+      el.style.setProperty('min-height', '0', 'important');
+      el.style.setProperty('max-height', 'none', 'important');
+      el.style.setProperty('overflow', 'visible', 'important');
+      el.style.setProperty('margin', '0', 'important');
+      el.style.setProperty('padding', '0', 'important');
+    });
+
+    /* Let the embedded report expose its full scrollable content to Chrome. */
+    [doc.documentElement, doc.body, doc.querySelector('main')].forEach(function (el) {
+      if (!el) return;
+      el.style.setProperty('height', 'auto', 'important');
+      el.style.setProperty('min-height', '0', 'important');
+      el.style.setProperty('max-height', 'none', 'important');
+      el.style.setProperty('overflow', 'visible', 'important');
+    });
+
+    var bodyHeight = Math.max(
+      doc.body.scrollHeight || 0,
+      doc.body.offsetHeight || 0,
+      doc.body.getBoundingClientRect().height || 0
+    );
+    var docHeight = Math.max(
+      doc.documentElement.scrollHeight || 0,
+      doc.documentElement.offsetHeight || 0,
+      doc.documentElement.getBoundingClientRect().height || 0
+    );
+    var contentHeight = Math.ceil(Math.max(bodyHeight, docHeight) + 16);
+
+    frame.style.setProperty('display', 'block', 'important');
+    frame.style.setProperty('width', '100%', 'important');
+    frame.style.setProperty('height', contentHeight + 'px', 'important');
+    frame.style.setProperty('min-height', '0', 'important');
+    frame.style.setProperty('max-height', 'none', 'important');
+    frame.style.setProperty('overflow', 'visible', 'important');
+    frame.style.setProperty('border', '0', 'important');
+  }
+
+  function restoreAfterPrint() {
+    if (!snapshot) return;
+    /* Restore the embedded document styles first, then the outer page. */
+    for (var i = snapshot.length - 1; i >= 0; i--) restoreStyle(snapshot[i]);
+    snapshot = null;
+  }
+
+  window.addEventListener('beforeprint', prepareSummaryPrint);
+  window.addEventListener('afterprint', restoreAfterPrint);
+
+  try {
+    var media = window.matchMedia('print');
+    if (media && media.addEventListener) {
+      media.addEventListener('change', function (event) {
+        if (event.matches) prepareSummaryPrint();
+        else restoreAfterPrint();
+      });
+    } else if (media && media.addListener) {
+      media.addListener(function (event) {
+        if (event.matches) prepareSummaryPrint();
+        else restoreAfterPrint();
+      });
+    }
+  } catch (_) {}
+})();
