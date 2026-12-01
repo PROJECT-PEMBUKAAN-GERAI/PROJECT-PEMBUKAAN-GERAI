@@ -440,9 +440,10 @@ function mppStoreRanking(){
   let item=byStore.get(name)||{name,branches:new Set(),need:0,join:0,gap:0,shortages:[]};
   item.branches.add(branch[0]);
   roles.forEach(r=&gt;{
-   const role=String(r[0]||&#x27;&#x27;).trim().toUpperCase(),need=Number(r[1])||0,gap=Number(r[2])||0,join=Number(r[7])||0;
+   const role=String(r[0]||&#x27;&#x27;).trim().toUpperCase(),need=Number(r[1])||0,rawGap=Number(r[2]),gap=Number.isFinite(rawGap)?rawGap:0,join=Number(r[7])||0;
    item.need+=need;item.gap+=gap;item.join+=join;
-   if(gap&gt;0)item.shortages.push({role,gap});
+   /* GAP dari Supabase (kolom Excel GAP) adalah satu-satunya sumber label kekurangan. Nilai 0/kosong tidak boleh menghasilkan label rekrutmen. */
+   if(gap&gt;0){const prior=item.shortages.find(v=&gt;v.role===role);if(prior)prior.gap+=gap;else item.shortages.push({role,gap});}
   });
   byStore.set(name,item);
  }));
