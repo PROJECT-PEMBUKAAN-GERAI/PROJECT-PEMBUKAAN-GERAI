@@ -6755,3 +6755,40 @@ body:has(#gpc-progress-q4-q1-page:not([hidden])) #subnav {
     border: 0 !important;
   }
 }
+
+/* DETAIL MPP ONLY — muted mint, compact layout, and readable total row */
+#mpp-detail .mpp-detail-card{background:#fff;border:1px solid #d8e9df;border-radius:14px;box-shadow:0 3px 12px rgba(49,91,67,.055)}
+#mpp-detail .mpp-detail-heading{padding:13px 16px;background:#f3f9f5;border-bottom:1px solid #e2eee6}
+#mpp-detail .mpp-detail-heading h2{color:#244b38;font-size:18px}
+#mpp-detail .mpp-detail-heading p{color:#718477;font-size:11px}
+#mpp-detail .mpp-filter-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 15px;background:#fbfdfb;border-bottom:1px solid #e6efe9}
+#mpp-detail .mpp-filter-row label{font-size:11px;font-weight:850;letter-spacing:.2px;color:#385b47}
+#mpp-detail #mppStoreFilter{min-width:240px;max-width:min(420px,100%);height:36px;padding:0 34px 0 11px;border:1px solid #cbded1;border-radius:8px;background:#fff;color:#294b37;font:600 12px inherit}
+#mpp-detail #mppStoreFilter:focus{outline:2px solid #b8ddc5;outline-offset:1px}
+#mpp-detail .mpp-filter-row .mpp-collapse-btn{margin-left:auto;border:1px solid #c9dfd0;background:#f7fbf8;color:#456b53;border-radius:8px;padding:8px 12px;font-size:11px;font-weight:800}
+#mpp-detail .mpp-table-scroll{padding:9px;overflow:auto;max-width:100%}
+#mpp-detail .mpp-detail-table{width:100%;min-width:1120px;border-collapse:separate;border-spacing:0;font-size:11px}
+#mpp-detail .mpp-detail-table th{background:#eaf5ee;color:#304f3c;padding:8px 7px;font-size:10px;font-weight:850;border:0;border-bottom:1px solid #d8e9de;white-space:nowrap}
+#mpp-detail .mpp-detail-table th:first-child,#mpp-detail .mpp-detail-table td:first-child{min-width:220px;text-align:left}
+#mpp-detail .mpp-detail-table th.mpp-fulfillment-heading,#mpp-detail .mpp-detail-table td.mpp-fulfillment-cell{min-width:210px}
+#mpp-detail .mpp-detail-table td{padding:6px 7px;color:#334c3c;border:0;border-bottom:1px solid #e8f0ea;text-align:center;white-space:nowrap;line-height:1.2}
+#mpp-detail .mpp-detail-table tr.mpp-total td{background:#d8eee1;color:#203d2d!important;font-weight:900;border-bottom:1px solid #c7e2d1}
+#mpp-detail .mpp-detail-table tr.mpp-branch td{background:#e8f4ec;color:#315941;font-weight:850;border-bottom:1px solid #d9eade}
+#mpp-detail .mpp-detail-table tr.mpp-store td{background:#fff;color:#405747;font-weight:700}
+#mpp-detail .mpp-detail-table tr.mpp-store.short td{background:#fffaf1;color:#78633d}
+#mpp-detail .mpp-detail-table tr.mpp-role td{background:#fbfdfb;color:#718276;font-size:10px}
+#mpp-detail .mpp-detail-table tr.mpp-role td:first-child{padding-left:34px}
+#mpp-detail .mpp-fulfillment-wrap{display:flex;align-items:center;gap:7px;min-width:190px}
+#mpp-detail .mpp-fulfillment-track{display:block;position:relative;flex:1;height:10px;min-width:70px;overflow:hidden;border-radius:999px;background:#edf3ef}
+#mpp-detail .mpp-fulfillment-bar{display:block;height:100%;border-radius:999px}
+#mpp-detail .mpp-fulfillment-bar.good{background:#8fc9a5}
+#mpp-detail .mpp-fulfillment-bar.mid{background:#e7d18b}
+#mpp-detail .mpp-fulfillment-bar.low{background:#e5a5a5}
+#mpp-detail .mpp-fulfillment-value{flex:0 0 57px;text-align:right;color:#355642;font-size:10px;font-weight:850;font-variant-numeric:tabular-nums}
+@media(max-width:700px){#mpp-detail .mpp-filter-row{gap:8px;padding:9px}#mpp-detail #mppStoreFilter{min-width:180px;flex:1}#mpp-detail .mpp-filter-row .mpp-collapse-btn{margin-left:0}#mpp-detail .mpp-detail-table{min-width:1080px}}
+
+
+/* Detail MPP: make TOTAL fulfillment percentage readable in dark text only. */
+#mpp-detail .mpp-detail-table tr.mpp-total td .mpp-fulfillment-value{
+  color:#203d2d !important;
+}
